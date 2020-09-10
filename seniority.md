@@ -10,6 +10,18 @@ A server-wide daily cap can also be set so that people do not "farm" points. To 
 
 User point activity can be viewed by those with administrative roles. Users can also be exempt from role addition/removal by adding them to the blacklist.
 
+## Server Setup and Usage
+### Setup
+* **Eligible Messages:**
+* **Eligible Channels:**
+* **Daily Cap:**
+
+### Managing Users
+
+* **Grant/Remove:** If you have the role process automated, you do not need to worry about granting/removing the role from eligible/ineligible users. If you choose the manual route, use `^seniority grant grantnow` and `^seniority grant removenow` to grant/remove the role from the eligible/ineligible users.
+* **Blacklist:** If you would like to remove a user from the process (i.e. allow them to have the role or never get the role permanently/temporarily), add them to the blacklist through `^seniority blacklist userid reasonwhy`. To put them back into the process, use `^seniority unblacklist userid`.
+* **User History:** 
+
 ## Installation requirements
 ```shell script
 sudo apt-get install libsqliteodbc
