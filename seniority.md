@@ -12,14 +12,15 @@ User point activity can be viewed by those with administrative roles. Users can 
 
 ## Server Setup and Usage
 ### Setup
-* **Eligible Messages:**
-* **Eligible Channels:**
+* **Message Eligibility:**
+* **Channel Eligibility:**
 * **Daily Cap:**
 
 ### Managing Users
 
-* **Grant/Remove:** If you have the role process automated, you do not need to worry about granting/removing the role from eligible/ineligible users. If you choose the manual route, use `^seniority grant grantnow` and `^seniority grant removenow` to grant/remove the role from the eligible/ineligible users.
-* **Blacklist:** If you would like to remove a user from the process (i.e. allow them to have the role or never get the role permanently/temporarily), add them to the blacklist through `^seniority blacklist userid reasonwhy`. To put them back into the process, use `^seniority unblacklist userid`.
+* **Grant/Remove Role:** If you have the role process automated, you do not need to worry about granting/removing the role from eligible/ineligible users. If you choose the manual route, use `^seniority grant grantnow` and `^seniority grant removenow` to grant/remove the role from the eligible/ineligible users.
+* **Blacklist:** If you would like to remove a user from the process (i.e. allow them to always have the role or never get the role permanently/temporarily), add them to the blacklist through `^seniority blacklist userid reasonwhy`. To put them back into the process, use `^seniority unblacklist userid`. You can see all users on the blacklist through `^seniority config`.
+* **Users Above/Near/Below Threshold:** You can see a list of users who are above, near, and below the specified point threshold through `^seniority grant listabove`, `^seniority grant listnear`, and `^seniority grant listbelow` respectively.
 * **User History:** 
 
 ## Installation requirements
