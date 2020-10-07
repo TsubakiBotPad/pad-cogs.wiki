@@ -73,4 +73,4 @@ To setup, you'll have to run:
 If you run the pipeline or your bot instance through a venv, you'll also have to specify the python executable that you want to run pipeline files from:
 `[p]padguidedb setpythonexecutable /path/to/pipeline-venv/bin/python`
 
-After PDB has been setup, bot admins can delegate PDB admins via `[p]pdb addadmin`.  Once granted these permissions, they will be able to use any PDB functionality until their admin status is removed.  
+After PDB has been setup, bot admins can delegate PDB admins via `[p]padguidedb addadmin`.  Once granted these permissions, they will be able to use any PDB functionality until their admin status is removed.  
