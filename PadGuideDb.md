@@ -37,10 +37,10 @@ First, to find the dungeon_id of the dungeon you're looking for, you must run `[
 > ```
 
 Once you've decided which dungeon you want to run, you can automate some runs of the dungeon via `[p]padguidedb loaddungeon <server> <dungeon_id> <dungeon_floor_id> [queues]`<br>
-`server` is the server that you want to query from.  You can only query dungeons that are open right now, so if it's not open in NA/JP, you'll have to try the other one.  <br>
-`dungeon_id` is the dungeon id you got from the previous command.<br>
-`dungeon_floor_id` is the index of the floor.  The bottom-most floor is 1, and it goes up from there.  Monster Hunter Collab 2 Master difficult is 3 because it's the third from the bottom.<br>
-`queues` is the number of times you want to run the dungeon 100 times.  defaults to 1 (100 total runs), but it can be up to 5 (500 total runs).  You can do more than 500 runs by running the command more than once, and you can have up to 6000 pending runs in the queue at a time.
+* `server` is the server that you want to query from.  You can only query dungeons that are open right now, so if it's not open in NA/JP, you'll have to try the other one.  <br>
+* `dungeon_id` is the dungeon id you got from the previous command.<br>
+* `dungeon_floor_id` is the index of the floor.  The bottom-most floor is 1, and it goes up from there.  Monster Hunter Collab 2 Master difficult is 3 because it's the third from the bottom.<br>
+* `queues` is the number of times you want to run the dungeon 100 times.  defaults to 1 (100 total runs), but it can be up to 5 (500 total runs).  You can do more than 500 runs by running the command more than once, and you can have up to 6000 pending runs in the queue at a time.
 
 This command takes a while to run, but it'll tell you in chat each time it finishes one group of 100 runs.  
 
