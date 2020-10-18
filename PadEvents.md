@@ -23,4 +23,4 @@ You can also get DMs from Tsubaki when events are starting. This command is a bi
 
 If you want to edit your AEDs, run `^aed list` and then you'll get a numbered list of ongoing AEDs. Then you can edit or remove based on the number. You'll be prompted for confirmation if you try to delete. You can also delete all of your AEDs at once with `^aed purge`.
 
-You can also set an offset for DMs; however, this feature (just the offset part) is donor/patron-only. If you are unable to donate and want the offset functionality you can still make a personal server with you and Tsubaki and set up an Autoeventping.
+You can also set an offset for DMs; however, this feature (just the offset part) is donor/patron-only due to some server load concerns. If you are unable to donate and want the offset functionality you can still make a personal server with you and Tsubaki and set up an Autoeventping. If you want to donate, you can do so [at our Patreon](https://www.patreon.com/tsubaki_bot)!
