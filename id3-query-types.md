@@ -3,6 +3,7 @@
 * Evolution types
 * Collabs/series
 * Awakenings
+* Type of monster
 
 ## Identifiers
 * Monster name
