@@ -4,6 +4,7 @@
 * Collabs/series
 * Awakenings
 * Type of monster (dragon/devil/etc)
+* Boss if it's a dungeon spawn (this is a ton of work compared to the other things, and definitely extremely low priority)
 
 ## Identifiers
 * Monster name
