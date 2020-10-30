@@ -1,5 +1,8 @@
 ## Manual integration tests on modification
 1. Padinfo (uses everything)
+    * check `^id` (all tabs)
+        * evos tab including a card with an evo gem showing that evo gem's used-in cards
+        * scroll buttons in both evo and number mode
 2. Padglobal (uses monsters)
     * check `^which`, including:
         * `^which odindra` (mp card)
