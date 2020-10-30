@@ -8,7 +8,7 @@
         * `^which odindra` (mp card)
         * `^which tornado holy dragon` (farmable)
         * `^which creuse` (uncontroversial)
-    * check `^addwhich`
+    * check `^padglobal addwhich`
 3. Padevents (uses events)
     * check `^eventsna`
 4. Padsearch (uses monsters)
