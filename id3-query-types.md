@@ -1,5 +1,6 @@
 ## Modifiers
 * Attributes
+* Subattributes should rank with very low priority score
 * Evolution types
 * Collabs/series
 * Awakenings
