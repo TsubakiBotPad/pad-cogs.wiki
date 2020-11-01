@@ -2,6 +2,8 @@
 1. Padinfo (uses everything)
     * check `^id` (all tabs)
         * evos tab including a card with an evo gem showing that evo gem's used-in cards
+            * `^id uuvo typhon` should be typhon ana
+            * `^id revo typhon` should be dx typhon, 3908
         * scroll buttons in both evo and number mode
 2. Padglobal (uses monsters)
     * check `^which`, including:
