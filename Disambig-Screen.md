@@ -7,3 +7,6 @@ User Id's a monster and oh no! ^id sonia has nothing!
 ## Second message
 
 This is a normal id menu with all of the tabs available for the card from the first message. You can normally scroll through it just like a normal id menu, but if you re-click :eyes: in first menu then this message will update to the card from the first message that you clicked 👀 on
+
+## Timeouts
+The timeouts of the emojis should be linked together, i.e. clicking a rection in the second message resets the 30s cooldown of the first message and vice versa.
