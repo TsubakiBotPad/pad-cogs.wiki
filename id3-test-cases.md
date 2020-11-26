@@ -12,7 +12,7 @@
 | grigory                                                               |        |             |
 | horus                                                                 |        |             |
 | dracoblade                                                            |        |             |
-| poring                                                                |        |             |
+| poring                                                                |        |     self evo mats don't crash evo trees     |
 | alcyone                                                               |        |             |
 | fagan                                                                 |        |             |
 | tethys                                                                |        |             |
