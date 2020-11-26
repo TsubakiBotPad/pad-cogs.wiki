@@ -22,3 +22,4 @@
 | greed egg                                                             |  6410      |             |
 | rhamamoa                                                              |  6412      |             |
 | amylnea                                                               |  6399  |    maybe she should be the manual override           |
+| revo wrath egg                                                        |  6415  | prefix ignores name thing |
