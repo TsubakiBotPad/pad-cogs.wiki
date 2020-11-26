@@ -2,7 +2,7 @@
 | --------------------------------------------------------------------- | ------ | ----------- |
 | Valkyrie                                                              |        |             |
 | Cotton                                                                |        |             |
-| Kali                                                                  |        |             |
+| Kali                                                                  |  Disambig screen      |             |
 | L Kali                                                                |        |             |
 | D Kali                                                                |        |             |
 | Sonia                                                                 |        |             |
@@ -17,7 +17,7 @@
 | fagan                                                                 |        |             |
 | tethys                                                                |        |             |
 | l/b trojan                                                            |        |             |
-| anubis anubis anubis anubis anubis anubis anubis anubis anubis anubis |        |             |
-| egg of greed                                                          |        |             |
-| greed egg                                                             |        |             |
-| rhamamoa                                                              |        |             |
+| anubis anubis anubis anubis anubis anubis anubis anubis anubis anubis |        |    not crashing/inf loading         |
+| egg of greed                                                          |  6410      |    manual config        |
+| greed egg                                                             |  6410      |     manual config        |
+| rhamamoa                                                              |  6412      |             |
