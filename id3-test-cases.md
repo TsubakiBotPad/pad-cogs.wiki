@@ -18,6 +18,6 @@
 | tethys                                                                |        |             |
 | l/b trojan                                                            |        |             |
 | anubis anubis anubis anubis anubis anubis anubis anubis anubis anubis |        |    not crashing/inf loading         |
-| egg of greed                                                          |  6410      |    manual config        |
-| greed egg                                                             |  6410      |     manual config        |
+| egg of greed                                                          |  6410      |            |
+| greed egg                                                             |  6410      |             |
 | rhamamoa                                                              |  6412      |             |
