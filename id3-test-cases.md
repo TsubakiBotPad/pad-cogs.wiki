@@ -21,3 +21,4 @@
 | egg of greed                                                          |  6410      |            |
 | greed egg                                                             |  6410      |             |
 | rhamamoa                                                              |  6412      |             |
+| amylnea                                                               |  6399  |               |
