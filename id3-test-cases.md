@@ -23,3 +23,5 @@
 | rhamamoa                                                              |  6412      |             |
 | amylnea                                                               |  6399  |    maybe she should be the manual override           |
 | revo wrath egg                                                        |  6415  | prefix ignores name thing |
+| base fire golem                                                       | 78 | returns 80 in id1 |
+| base jotunn                                                           | 78 | completely broken in id1 |
