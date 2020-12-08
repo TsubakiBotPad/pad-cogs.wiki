@@ -49,6 +49,10 @@ Once the bot has finished all of its runs, you can look at the data via `[p]padg
 
 First it will show you how many runs per floor you have, and then it will say how many drops of each monster you got per floor.
 
+
+
+To clear all old data from a dungeon, ask a bot admin to run `[p]padguidedb cleardungeon <dungeon_id>`
+
 #### Pipeline
 To run the data pipeline, use `[p]padguidedb pipeline fulletl`.
 
