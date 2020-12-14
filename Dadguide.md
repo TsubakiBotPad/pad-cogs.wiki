@@ -5,7 +5,7 @@
             * `^id uuvo typhon` should be typhon ana
             * `^id revo typhon` should be dx typhon, 3908
         * scroll buttons in both evo and number mode
-    * Check awakening-restricted latents
+    * Awakening-restricted latents
         * Yoh Asakura (6184) does not have absorb pierce latent from SA
         * Revo parv (3243) - multiple latents work (sorting doesn't break)
 2. Padglobal (uses monsters)
