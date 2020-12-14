@@ -5,6 +5,7 @@
             * `^id uuvo typhon` should be typhon ana
             * `^id revo typhon` should be dx typhon, 3908
         * scroll buttons in both evo and number mode
+    * Yoh Asakura (6184) does not have absorb pierce latent from SA
 2. Padglobal (uses monsters)
     * check `^which`, including:
         * `^which odindra` (mp card)
