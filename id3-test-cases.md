@@ -26,3 +26,4 @@
 | base fire golem                                                       | 78 | returns 80 in id1 |
 | base jotunn                                                           | 78 | completely broken in id1 |
 | xmas tama                                                             | 6820 | low prio in name from tama should not extend to REM cards |
+| seina                                                                 | 6660 | show transformed version not base |
