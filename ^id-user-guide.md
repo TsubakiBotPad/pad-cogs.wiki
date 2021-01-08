@@ -30,7 +30,7 @@ A query has a few parts:
     * If you specify an id number along with evo type prefixes, the evo type prefixes will still apply.
 
 ## Available prefixes
-We plan to make more user-friendly documentation, but for now see [this Python file](https://github.com/TsubakiBotPad/pad-cogs/blob/master/dadguide/token_mappings.py). The things in parentheses are the prefixes.
+We [plan to make more user-friendly documentation](https://github.com/TsubakiBotPad/pad-cogs/issues/424), but for now see [this Python file](https://github.com/TsubakiBotPad/pad-cogs/blob/master/dadguide/token_mappings.py). The things in parentheses are the prefixes.
 
 ## Getting help
 If you want help with running `^id` queries, one of the best ways is to run the command `^idhelp <monster id number>` and look at the lists of tokens. The tokens are divided into three classes:
