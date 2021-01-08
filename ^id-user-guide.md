@@ -6,15 +6,16 @@ This guide is about `^id3`!!
 1. You can no longer put "prefixes" attached to the name of the monster without a space. For example, you used to be able to query `ashiva` and get Awoken Shiva; this no longer works, you now need to write `a shiva` with a space. The same thing for like `ny ganesha` etc.
 2. The prefix `x` doesn't exist anymore for xmas cards, it's now `xm`. That's because `x` is used for null-main-attribute cards, and we can't have any overlapping prefixes.
 
-### New features
+**New features**
 1. You can now specify **multiple prefixes** like in `^id2`! For example `^id base gh yomi` works! Or `^id l equip shelling ford`
-2. We have a TON of new prefixes (if you don't know what this means, see next section)!
+2. We have a TON of new prefixes (if you don't know what this means, see [next section](https://github.com/TsubakiBotPad/pad-cogs/wiki/%5Eid-User-guide))!
     * Types (god, attacker, etc)
     * Awakenings (7c, fua, tpa, taperes, etc)
     * A lot more series than before (dbdc, mystics, etc - though it's not complete yet, we're working on it still)
     * Rarity - based on both the actual card, and the base of the tree (via either 7* or 7*b)
-3. You can do e.g. `^id revo 130` to get revo Hades
-4. The lookup is better in a lot of ways, and we've been able to remove a lot of manual configuration
+3. You can now NEGATE prefixes! For example `^id bal -god mori` returns Awoken Mori (as opposed to revo, which would be returned by `^id bal mori)
+4. You can do e.g. `^id revo 130` to get revo Hades
+5. The lookup is better in a lot of ways, and we've been able to remove a lot of manual configuration
 
 ## Parts of a query
 A query has a few parts:
