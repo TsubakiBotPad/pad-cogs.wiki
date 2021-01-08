@@ -26,3 +26,6 @@ A query has a few parts:
     * Series name or nickname
     * `nonpixel` or `np` or `nonchibi` or `nc`
     * Evo types - `base`, `equip`, `revo`, etc
+2. The name of the monster (also optional) - if you want, you can specify only prefixes, particularly if one of the prefixes is a series name. But usually you will want to also specify a monster name too. We do some fuzzy matching. The name of a monster could also be an id number.
+    * If you specify an id number along with evo type prefixes, the evo type prefixes will still apply.
+
