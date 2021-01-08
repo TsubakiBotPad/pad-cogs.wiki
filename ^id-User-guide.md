@@ -1,0 +1,28 @@
+This guide is about `^id3`!!
+
+## Differences from ^id1
+
+### Regressions (things that no longer work)
+1. You can no longer put "prefixes" attached to the name of the monster without a space. For example, you used to be able to query `ashiva` and get Awoken Shiva; this no longer works, you now need to write `a shiva` with a space. The same thing for like `ny ganesha` etc.
+2. The prefix `x` doesn't exist anymore for xmas cards, it's now `xm`. That's because `x` is used for null-main-attribute cards, and we can't have any overlapping prefixes.
+
+### New features
+1. You can now specify **multiple prefixes** like in `^id2`! For example `^id base gh yomi` works! Or `^id l equip shelling ford`
+2. We have a TON of new prefixes (if you don't know what this means, see next section)!
+    * Types (god, attacker, etc)
+    * Awakenings (7c, fua, tpa, taperes, etc)
+    * A lot more series than before (dbdc, mystics, etc - though it's not complete yet, we're working on it still)
+    * Rarity - based on both the actual card, and the base of the tree (via either 7* or 7*b)
+3. You can do e.g. `^id revo 130` to get revo Hades
+4. The lookup is better in a lot of ways, and we've been able to remove a lot of manual configuration
+
+## Parts of a query
+A query has a few parts:
+1. Prefixes (optional) - you can specify 0 or more prefixes. These can include:
+    * Attributes - `r` or `rl` or `r/l` etc are supported.
+    * Types - `god`, `attacker`, etc are supported
+    * Awakenings - `taperes`, `tpa`, etc
+    * Rarity - `7*` or `7*b` to refer to the rarity of the card or the rarity of the card's tree's base, respectively
+    * Series name or nickname
+    * `nonpixel` or `np` or `nonchibi` or `nc`
+    * Evo types - `base`, `equip`, `revo`, etc
