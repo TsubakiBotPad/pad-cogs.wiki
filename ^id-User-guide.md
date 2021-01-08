@@ -29,3 +29,10 @@ A query has a few parts:
 2. The name of the monster (also optional) - if you want, you can specify only prefixes, particularly if one of the prefixes is a series name. But usually you will want to also specify a monster name too. We do some fuzzy matching. The name of a monster could also be an id number.
     * If you specify an id number along with evo type prefixes, the evo type prefixes will still apply.
 
+## Getting help
+If you want help with running `^id` queries, one of the best ways is to run the command `^idhelp <monster id number>` and look at the lists of tokens. The tokens are divided into three classes:
+* Prefix tokens
+* Name tokens
+* Manual tokens
+
+Both name tokens and manual tokens fall into the "name of the monster" category, but manual tokens are treated with higher priority. Reading these reports will make you an expert in no time at all!
