@@ -9,7 +9,7 @@ Jump to...
 
 ## Differences from ^id1
 
-### Regressions (things that no longer work)
+### Breaking changes
 1. You can no longer put "prefixes" attached to the name of the monster without a space. For example, you used to be able to query `ashiva` and get Awoken Shiva; this no longer works, you now need to write `a shiva` with a space. The same thing for like `ny ganesha` etc.
 2. The prefix `x` doesn't exist anymore for xmas cards, it's now `xm`. That's because `x` is used for null-main-attribute cards, and we can't have any overlapping prefixes.
 
