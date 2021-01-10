@@ -31,56 +31,56 @@ A query has a few parts:
     * If you specify an id number along with evo type prefixes, the evo type prefixes will still apply.
 
 ## Available prefixes
-| Category    | Tokens                                                                                                                     |
-|-------------|----------------------------------------------------------------------------------------------------------------------------|
-| Fire        | r,red,fire                                                                                                                 |
-| Water       | b,blue,water                                                                                                               |
-| Wood        | g,green,wood                                                                                                               |
-| Light       | l,light,yellow                                                                                                             |
-| Dark        | d,dark,purple                                                                                                              |
-| Nil         | nil,x,none,null,white                                                                                                      |
-| sub Fire    | ?r,?red,?fire                                                                                                              |
-| sub Water   | ?b,?blue,?water                                                                                                            |
-| sub Wood    | ?g,?green,?wood                                                                                                            |
-| sub Light   | ?l,?light,?yellow                                                                                                          |
-| sub Dark    | ?d,?dark,?purple                                                                                                           |
-| sub Nil     | ?nil,?x,?none,?null                                                                                                        |
-| Fire/Fire   | rr,r/r,red/red,red/fire,fire/red,fire/fire                                                                                 |
-| Fire/Water  | rb,r/b,red/blue,red/water,fire/blue,fire/water                                                                             |
-| Fire/Wood   | rg,r/g,red/green,red/wood,fire/green,fire/wood                                                                             |
-| Fire/Light  | rl,r/l,red/light,red/yellow,fire/light,fire/yellow                                                                         |
-| Fire/Dark   | rd,r/d,red/dark,red/purple,fire/dark,fire/purple                                                                           |
-| Fire/Nil    | rx,r/x,red/nil,red/none,red/null,fire/nil,fire/none,fire/null                                                              |
-| Water/Fire  | br,b/r,blue/red,blue/fire,water/red,water/fire                                                                             |
-| Water/Water | bb,b/b,blue/blue,blue/water,water/blue,water/water                                                                         |
-| Water/Wood  | bg,b/g,blue/green,blue/wood,water/green,water/wood                                                                         |
-| Water/Light | bl,b/l,blue/light,blue/yellow,water/light,water/yellow                                                                     |
-| Water/Dark  | bd,b/d,blue/dark,blue/purple,water/dark,water/purple                                                                       |
-| Water/Nil   | bx,b/x,blue/nil,blue/none,blue/null,water/nil,water/none,water/null                                                        |
-| Wood/Fire   | gr,g/r,green/red,green/fire,wood/red,wood/fire                                                                             |
-| Wood/Water  | gb,g/b,green/blue,green/water,wood/blue,wood/water                                                                         |
-| Wood/Wood   | gg,g/g,green/green,green/wood,wood/green,wood/wood                                                                         |
-| Wood/Light  | gl,g/l,green/light,green/yellow,wood/light,wood/yellow                                                                     |
-| Wood/Dark   | gd,g/d,green/dark,green/purple,wood/dark,wood/purple                                                                       |
-| Wood/Nil    | gx,g/x,green/nil,green/none,green/null,wood/nil,wood/none,wood/null                                                        |
-| Light/Fire  | lr,l/r,light/red,light/fire,yellow/red,yellow/fire                                                                         |
-| Light/Water | lb,l/b,light/blue,light/water,yellow/blue,yellow/water                                                                     |
-| Light/Wood  | lg,l/g,light/green,light/wood,yellow/green,yellow/wood                                                                     |
-| Light/Light | ll,l/l,light/light,light/yellow,yellow/light,yellow/yellow                                                                 |
-| Light/Dark  | ld,l/d,light/dark,light/purple,yellow/dark,yellow/purple                                                                   |
-| Light/Nil   | lx,l/x,light/nil,light/none,light/null,yellow/nil,yellow/none,yellow/null                                                  |
-| Dark/Fire   | dr,d/r,dark/red,dark/fire,purple/red,purple/fire                                                                           |
-| Dark/Water  | db,d/b,dark/blue,dark/water,purple/blue,purple/water                                                                       |
-| Dark/Wood   | dg,d/g,dark/green,dark/wood,purple/green,purple/wood                                                                       |
-| Dark/Light  | dl,d/l,dark/light,dark/yellow,purple/light,purple/yellow                                                                   |
-| Dark/Dark   | dd,d/d,dark/dark,dark/purple,purple/dark,purple/purple                                                                     |
-| Dark/Nil    | dx,d/x,dark/nil,dark/none,dark/null,purple/nil,purple/none,purple/null                                                     |
-| Nil/Fire    | nil/red,nil/fire,xr,x/r,none/red,none/fire,null/red,null/fire,white/red,white/fire                                         |
-| Nil/Water   | nil/blue,nil/water,xb,x/b,none/blue,none/water,null/blue,null/water,white/blue,white/water                                 |
-| Nil/Wood    | nil/green,nil/wood,xg,x/g,none/green,none/wood,null/green,null/wood,white/green,white/wood                                 |
-| Nil/Light   | nil/light,nil/yellow,xl,x/l,none/light,none/yellow,null/light,null/yellow,white/light,white/yellow                         |
-| Nil/Dark    | nil/dark,nil/purple,xd,x/d,none/dark,none/purple,null/dark,null/purple,white/dark,white/purple                             |
-| Nil/Nil     | nil/nil,nil/none,nil/null,xx,x/x,none/nil,none/none,none/null,null/nil,null/none,null/null,white/nil,white/none,white/null |
+| Meaning     | Tokens                                                                                                                                                              |
+|-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Fire        | `r`, `red`, `fire`                                                                                                                                                  |
+| Water       | `b`, `blue`, `water`                                                                                                                                                |
+| Wood        | `g`, `green`, `wood`                                                                                                                                                |
+| Light       | `l`, `light`, `yellow`                                                                                                                                              |
+| Dark        | `d`, `dark`, `purple`                                                                                                                                               |
+| Nil         | `nil`, `x`, `none`, `null`, `white`                                                                                                                                 |
+| Sub Fire    | `?r`, `?red`, `?fire`                                                                                                                                               |
+| Sub Water   | `?b`, `?blue`, `?water`                                                                                                                                             |
+| Sub Wood    | `?g`, `?green`, `?wood`                                                                                                                                             |
+| Sub Light   | `?l`, `?light`, `?yellow`                                                                                                                                           |
+| Sub Dark    | `?d`, `?dark`, `?purple`                                                                                                                                            |
+| Sub Nil     | `?nil`, `?x`, `?none`, `?null`                                                                                                                                      |
+| Fire/Fire   | `rr`, `r/r`, `red/red`, `red/fire`, `fire/red`, `fire/fire`                                                                                                         |
+| Fire/Water  | `rb`, `r/b`, `red/blue`, `red/water`, `fire/blue`, `fire/water`                                                                                                     |
+| Fire/Wood   | `rg`, `r/g`, `red/green`, `red/wood`, `fire/green`, `fire/wood`                                                                                                     |
+| Fire/Light  | `rl`, `r/l`, `red/light`, `red/yellow`, `fire/light`, `fire/yellow`                                                                                                 |
+| Fire/Dark   | `rd`, `r/d`, `red/dark`, `red/purple`, `fire/dark`, `fire/purple`                                                                                                   |
+| Fire/Nil    | `rx`, `r/x`, `red/nil`, `red/none`, `red/null`, `fire/nil`, `fire/none`, `fire/null`                                                                                |
+| Water/Fire  | `br`, `b/r`, `blue/red`, `blue/fire`, `water/red`, `water/fire`                                                                                                     |
+| Water/Water | `bb`, `b/b`, `blue/blue`, `blue/water`, `water/blue`, `water/water`                                                                                                 |
+| Water/Wood  | `bg`, `b/g`, `blue/green`, `blue/wood`, `water/green`, `water/wood`                                                                                                 |
+| Water/Light | `bl`, `b/l`, `blue/light`, `blue/yellow`, `water/light`, `water/yellow`                                                                                             |
+| Water/Dark  | `bd`, `b/d`, `blue/dark`, `blue/purple`, `water/dark`, `water/purple`                                                                                               |
+| Water/Nil   | `bx`, `b/x`, `blue/nil`, `blue/none`, `blue/null`, `water/nil`, `water/none`, `water/null`                                                                          |
+| Wood/Fire   | `gr`, `g/r`, `green/red`, `green/fire`, `wood/red`, `wood/fire`                                                                                                     |
+| Wood/Water  | `gb`, `g/b`, `green/blue`, `green/water`, `wood/blue`, `wood/water`                                                                                                 |
+| Wood/Wood   | `gg`, `g/g`, `green/green`, `green/wood`, `wood/green`, `wood/wood`                                                                                                 |
+| Wood/Light  | `gl`, `g/l`, `green/light`, `green/yellow`, `wood/light`, `wood/yellow`                                                                                             |
+| Wood/Dark   | `gd`, `g/d`, `green/dark`, `green/purple`, `wood/dark`, `wood/purple`                                                                                               |
+| Wood/Nil    | `gx`, `g/x`, `green/nil`, `green/none`, `green/null`, `wood/nil`, `wood/none`, `wood/null`                                                                          |
+| Light/Fire  | `lr`, `l/r`, `light/red`, `light/fire`, `yellow/red`, `yellow/fire`                                                                                                 |
+| Light/Water | `lb`, `l/b`, `light/blue`, `light/water`, `yellow/blue`, `yellow/water`                                                                                             |
+| Light/Wood  | `lg`, `l/g`, `light/green`, `light/wood`, `yellow/green`, `yellow/wood`                                                                                             |
+| Light/Light | `ll`, `l/l`, `light/light`, `light/yellow`, `yellow/light`, `yellow/yellow`                                                                                         |
+| Light/Dark  | `ld`, `l/d`, `light/dark`, `light/purple`, `yellow/dark`, `yellow/purple`                                                                                           |
+| Light/Nil   | `lx`, `l/x`, `light/nil`, `light/none`, `light/null`, `yellow/nil`, `yellow/none`, `yellow/null`                                                                    |
+| Dark/Fire   | `dr`, `d/r`, `dark/red`, `dark/fire`, `purple/red`, `purple/fire`                                                                                                   |
+| Dark/Water  | `db`, `d/b`, `dark/blue`, `dark/water`, `purple/blue`, `purple/water`                                                                                               |
+| Dark/Wood   | `dg`, `d/g`, `dark/green`, `dark/wood`, `purple/green`, `purple/wood`                                                                                               |
+| Dark/Light  | `dl`, `d/l`, `dark/light`, `dark/yellow`, `purple/light`, `purple/yellow`                                                                                           |
+| Dark/Dark   | `dd`, `d/d`, `dark/dark`, `dark/purple`, `purple/dark`, `purple/purple`                                                                                             |
+| Dark/Nil    | `dx`, `d/x`, `dark/nil`, `dark/none`, `dark/null`, `purple/nil`, `purple/none`, `purple/null`                                                                       |
+| Nil/Fire    | `nil/red`, `nil/fire`, `xr`, `x/r`, `none/red`, `none/fire`, `null/red`, `null/fire`, `white/red`, `white/fire`                                                     |
+| Nil/Water   | `nil/blue`, `nil/water`, `xb`, `x/b`, `none/blue`, `none/water`, `null/blue`, `null/water`, `white/blue`, `white/water`                                             |
+| Nil/Wood    | `nil/green`, `nil/wood`, `xg`, `x/g`, `none/green`, `none/wood`, `null/green`, `null/wood`, `white/green`, `white/wood`                                             |
+| Nil/Light   | `nil/light`, `nil/yellow`, `xl`, `x/l`, `none/light`, `none/yellow`, `null/light`, `null/yellow`, `white/light`, `white/yellow`                                     |
+| Nil/Dark    | `nil/dark`, `nil/purple`, `xd`, `x/d`, `none/dark`, `none/purple`, `null/dark`, `null/purple`, `white/dark`, `white/purple`                                         |
+| Nil/Nil     | `nil/nil`, `nil/none`, `nil/null`, `xx`, `x/x`, `none/nil`, `none/none`, `none/null`, `null/nil`, `null/none`, `null/null`, `white/nil`, `white/none`, `white/null` |
 
 ## Getting help
 If you want help with running `^id` queries, one of the best ways is to run the command `^idhelp <monster id number>` and look at the lists of tokens. The tokens are divided into three classes:
