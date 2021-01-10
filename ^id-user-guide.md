@@ -33,6 +33,8 @@ A query has a few parts:
 ## Available prefixes
 ###Attributes
 
+### Attributes
+
 | Meaning     | Tokens                                                                                                                                                              |
 |-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Fire        | `r`, `red`, `fire`                                                                                                                                                  |
@@ -83,7 +85,8 @@ A query has a few parts:
 | None/Light  | `nil/light`, `nil/yellow`, `xl`, `x/l`, `none/light`, `none/yellow`, `null/light`, `null/yellow`, `white/light`, `white/yellow`                                     |
 | None/Dark   | `nil/dark`, `nil/purple`, `xd`, `x/d`, `none/dark`, `none/purple`, `null/dark`, `null/purple`, `white/dark`, `white/purple`                                         |
 | None/None   | `nil/nil`, `nil/none`, `nil/null`, `xx`, `x/x`, `none/nil`, `none/none`, `none/null`, `null/nil`, `null/none`, `null/null`, `white/nil`, `white/none`, `white/null` |
-###Types
+
+### Types
 
 | Meaning   | Tokens                     |
 |-----------|----------------------------|
@@ -99,112 +102,115 @@ A query has a few parts:
 | Awoken    | `awoken`                   |
 | Enhance   | `enhance`, `fodder`, `enh` |
 | Vendor    | `vendor`, `redeemable`     |
-###Evolutions
+
+### Evolutions
 
 | Meaning            | Tokens                                         |
 |--------------------|------------------------------------------------|
-| base               | `base`                                         |
-| evolved            | `evo`, `evolved`                               |
-| ulimate            | `uvo`, `ult`, `ultimate`, `uevo`               |
-| super ultimate     | `uuvo`, `uult`, `uultimate`, `uuevo`, `suvo`   |
-| transform          | `transform`, `trans`, `transformed`            |
-| awoken             | `awoken`, `awo`, `a`                           |
-| mega awoken        | `mega`, `mawoken`, `mawo`, `ma`, `mega awoken` |
-| reincarnated       | `revo`, `reincarnated`                         |
-| super reincarnated | `srevo`, `super`, `sr`, `super reincarnated`   |
-| pixel              | `pixel`, `p`, `dot`, `px`                      |
-| nonpixel           | `nonpixel`, `np`                               |
-###Awakenings
+| Base               | `base`                                         |
+| Evolved            | `evo`, `evolved`                               |
+| Ulimate            | `uvo`, `ult`, `ultimate`, `uevo`               |
+| Super Ultimate     | `uuvo`, `uult`, `uultimate`, `uuevo`, `suvo`   |
+| Transform          | `transform`, `trans`, `transformed`            |
+| Awoken             | `awoken`, `awo`, `a`                           |
+| Mega Awoken        | `mega`, `mawoken`, `mawo`, `ma`, `mega awoken` |
+| Reincarnated       | `revo`, `reincarnated`                         |
+| Super Reincarnated | `srevo`, `super`, `sr`, `super reincarnated`   |
+| Pixel              | `pixel`, `p`, `dot`, `px`                      |
+| Nonpixel           | `nonpixel`, `np`                               |
 
-| Meaning         | Tokens                                    |
-|-----------------|-------------------------------------------|
-| ENHANCEDHP      | `hp+`, `hp`                               |
-| ENHANCEDATK     | `atk+`, `atk`                             |
-| ENHANCEDRCV     | `rcv+`, `rcv`                             |
-| REDUCERED       | `elresr`, `elres`                         |
-| REDUCEBLUE      | `elresb`, `elres`                         |
-| REDUCEGREEN     | `elresg`, `elres`                         |
-| REDUCELIGHT     | `elresl`, `elres`                         |
-| REDUCEDARK      | `elresd`, `elres`                         |
-| AUTOHEAL        | `autoheal`                                |
-| BINDRES         | `unbindable`                              |
-| BLINDRES        | `resb`                                    |
-| JAMMERRES       | `resj`                                    |
-| POISONRES       | `resp`                                    |
-| ENHANCEDRED     | `oer`, `oe`                               |
-| ENHANCEDBLUE    | `oeb`, `oe`                               |
-| ENHANCEDGREEN   | `oeg`, `oe`                               |
-| ENHANCEDLIGHT   | `oel`, `oe`                               |
-| ENHANCEDDARK    | `oed`, `oe`                               |
-| EXTMOVE         | `te`, `finger`                            |
-| BINDRECOVERY    | `bindrcv`                                 |
-| SKILLBOOST      | `sb`                                      |
-| REDROW          | `rowr`, `row`                             |
-| BLUEROW         | `rowb`, `row`                             |
-| GREENROW        | `rowg`, `row`                             |
-| LIGHTROW        | `rowl`, `row`                             |
-| DARKROW         | `rowd`, `row`                             |
-| TPA             | `tpa`, `pronged`                          |
-| SKILLBINDRES    | `sbr`                                     |
-| ENHANCEDHEAL    | `htpa`, `oeh`                             |
-| MULTIBOOST      | `multi`, `mb`                             |
-| DRAGONKILLER    | `dk`, `drk`, `killer`                     |
-| GODKILLER       | `gk`, `gok`, `killer`                     |
-| DEVILKILLER     | `vk`, `dek`, `killer`                     |
-| MACHINEKILLER   | `mk`, `mak`, `killer`                     |
-| BALANCEDKILLER  | `bk`, `bak`, `killer`                     |
-| ATTACKERKILLER  | `ak`, `aak`, `killer`                     |
-| PHYSICALKILLER  | `pk`, `phk`, `killer`                     |
-| HEALERKILLER    | `hk`, `hek`, `killer`                     |
-| EVOMATKILLER    | `evok`, `a2killer`                        |
-| AWOKENKILLER    | `awok`, `a2killer`                        |
-| FODDERKILLER    | `enhk`, `a2killer`                        |
-| REDEEMKILLER    | `vendork`, `a2killer`                     |
-| ENHCOMBO7C      | `7c`                                      |
-| GUARDBREAK      | `gb`                                      |
-| FUA             | `fua`                                     |
-| ENHTEAMHP       | `teamhp`, `thp`                           |
-| ENHTEAMRCV      | `teamrcv`, `trcv`                         |
-| VDP             | `vdp`                                     |
-| EQUIP           | `equip`, `assist`, `eq`                   |
-| SUPERFUA        | `sfua`                                    |
-| SKILLCHARGE     | `rainbowhaste`, `skillcharge`, `hasteawo` |
-| UNBINDABLE      | `unbindable`                              |
-| EXTMOVEPLUS     | `te+`, `finger+`                          |
-| CLOUDRESIST     | `cloudres`, `cloud`                       |
-| TAPERESIST      | `taperes`, `tape`                         |
-| SKILLBOOSTPLUS  | `sb+`                                     |
-| HP80ORMORE      | `>80`, `highhp`                           |
-| HP50ORLESS      | `<50`, `lowhp`                            |
-| ELSHIELD        | `elshield`, `elh`, `hel`                  |
-| ELATTACK        | `el`                                      |
-| ENHCOMBO10C     | `10c`                                     |
-| COMBOORB        | `co`, `corb`                              |
-| VOICE           | `voice`                                   |
-| DUNGEONBONUS    | `dgbonus`, `dgboost`                      |
-| REDUCEDHP       | `hp-`                                     |
-| REDUCEDATK      | `atk-`                                    |
-| REDUCEDRCV      | `rcv-`                                    |
-| UNBLINDABLE     | `resb+`, `b+`                             |
-| UNJAMMABLE      | `resj+`, `j+`                             |
-| UNPOISONABLE    | `resp+`, `p+`                             |
-| JAMMERBLESSING  | `jblessing`, `sfj`, `jsurge`              |
-| POISONBLESSING  | `pblessing`, `sfp`, `psurge`              |
-| REDCOMBOCOUNT   | `ccr`                                     |
-| BLUECOMBOCOUNT  | `ccb`                                     |
-| GREENCOMBOCOUNT | `ccg`                                     |
-| LIGHTCOMBOCOUNT | `ccl`                                     |
-| DARKCOMBOCOUNT  | `ccd`                                     |
-###Misc
+### Awakenings
 
-| Meaning   | Tokens             |
-|-----------|--------------------|
-| chibi     | `chibi`, `mini`    |
-| farmable  | `farmable`, `nrem` |
-| rem       | `rem`              |
-| mp        | `mp`               |
-| injp      | `jp`               |
-| inna      | `na`               |
+| Meaning                 | Tokens                                    |
+|-------------------------|-------------------------------------------|
+| Enhanced HP             | `hp+`, `hp`                               |
+| Enhanced Attack         | `atk+`, `atk`                             |
+| Enhanced Recovery       | `rcv+`, `rcv`                             |
+| Reduce Fire Damage      | `elresr`, `elres`                         |
+| Reduce Water Damage     | `elresb`, `elres`                         |
+| Reduce Wood Damage      | `elresg`, `elres`                         |
+| Reduce Light Damage     | `elresl`, `elres`                         |
+| Reduce Dark Damage      | `elresd`, `elres`                         |
+| Auto-Recover            | `autoheal`                                |
+| Resistance-Bind         | `unbindable`                              |
+| Resistance-Blind        | `resb`                                    |
+| Resistance-Jammers      | `resj`                                    |
+| Resistance-Poison       | `resp`                                    |
+| Enhanced Fire Orbs      | `oer`, `oe`                               |
+| Enhanced Water Orbs     | `oeb`, `oe`                               |
+| Enhanced Wood Orbs      | `oeg`, `oe`                               |
+| Enhanced Light Orbs     | `oel`, `oe`                               |
+| Enhanced Dark Orbs      | `oed`, `oe`                               |
+| Extended Move Time      | `te`, `finger`                            |
+| Recover Bind            | `bindrcv`                                 |
+| Skill Boost             | `sb`                                      |
+| Enhanced Fire Att.      | `rowr`, `row`                             |
+| Enhanced Water Att.     | `rowb`, `row`                             |
+| Enhanced Wood Att.      | `rowg`, `row`                             |
+| Enhanced Light Att.     | `rowl`, `row`                             |
+| Enhanced Dark Att.      | `rowd`, `row`                             |
+| Two-Pronged Attack      | `tpa`, `pronged`                          |
+| Resistance-Skill Bind   | `sbr`                                     |
+| Enhanced Heal Orbs      | `htpa`, `oeh`                             |
+| Multi Boost             | `multi`, `mb`                             |
+| Dragon Killer           | `dk`, `drk`, `killer`                     |
+| God Killer              | `gk`, `gok`, `killer`                     |
+| Devil Killer            | `vk`, `dek`, `killer`                     |
+| Machine Killer          | `mk`, `mak`, `killer`                     |
+| Balanced Killer         | `bk`, `bak`, `killer`                     |
+| Attacker Killer         | `ak`, `aak`, `killer`                     |
+| Physical Killer         | `pk`, `phk`, `killer`                     |
+| Healer Killer           | `hk`, `hek`, `killer`                     |
+| Evo Killer              | `evok`, `a2killer`                        |
+| Awaken Killer           | `awok`, `a2killer`                        |
+| Enhance Killer          | `enhk`, `a2killer`                        |
+| Redeemable Killer       | `vendork`, `a2killer`                     |
+| Enhanced Combos         | `7c`                                      |
+| Guard Break             | `gb`                                      |
+| Bonus Attack            | `fua`                                     |
+| Enhanced Team HP        | `teamhp`, `thp`                           |
+| Enhanced Team Recovery  | `teamrcv`, `trcv`                         |
+| Damage Void Piercer     | `vdp`                                     |
+| Awoken Assist           | `equip`, `assist`, `eq`                   |
+| Super Bonus Attack      | `sfua`                                    |
+| Skill Charge            | `rainbowhaste`, `skillcharge`, `hasteawo` |
+| Resistance-Bind+        | `unbindable`                              |
+| Extended Move Time+     | `te+`, `finger+`                          |
+| Resistance-Clouds       | `cloudres`                                |
+| Resistance-Immobility   | `taperes`                                 |
+| Skill Boost+            | `sb+`                                     |
+| 80% or more HP Enhanced | `>80`, `highhp`                           |
+| 50% or less HP Enhanced | `<50`, `lowhp`                            |
+| [L] Heal Matching       | `elshield`, `elh`, `hel`                  |
+| [L] Increased Attack    | `el`                                      |
+| Super Enhanced Combos   | `10c`                                     |
+| Combo Orbs              | `co`, `corb`                              |
+| Skill Voice             | `voice`                                   |
+| Dungeon Bonus           | `dgbonus`, `dgboost`                      |
+| Reduced HP              | `hp-`                                     |
+| Reduced Attack          | `atk-`                                    |
+| Reduced Recovery        | `rcv-`                                    |
+| Resistance-Blind+       | `resb+`, `b+`                             |
+| Resistance-Jammers+     | `resj+`, `j+`                             |
+| Resistance-Poison+      | `resp+`, `p+`                             |
+| Blessing of Jammers     | `jblessing`, `sfj`, `jsurge`              |
+| Blessing of Poison Orbs | `pblessing`, `sfp`, `psurge`              |
+| Fire Combo Enhance      | `ccr`                                     |
+| Water Combo Enhance     | `ccb`                                     |
+| Wood Combo Enhance      | `ccg`                                     |
+| Light Combo Enhance     | `ccl`                                     |
+| Dark Combo Enhance      | `ccd`                                     |
+
+### Misc
+
+| Meaning      | Tokens             |
+|--------------|--------------------|
+| Chibi        | `chibi`, `mini`    |
+| Farmable     | `farmable`, `nrem` |
+| REM          | `rem`              |
+| MP           | `mp`               |
+| In JP Server | `jp`               |
+| In NA Server | `na`               |
 
 ## Getting help
 If you want help with running `^id` queries, one of the best ways is to run the command `^idhelp <monster id number>` and look at the lists of tokens. The tokens are divided into three classes:
