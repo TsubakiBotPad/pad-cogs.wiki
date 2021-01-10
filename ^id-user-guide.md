@@ -47,17 +47,13 @@ Both name tokens and manual tokens fall into the "name of the monster" category,
 
 ## Available prefixes
 
-### Attributes
-
 Jump to:
 
-[Evolutions](#evolutions)
-
-[Types](#types)
-
-[Misc](#misc)
-
-[Attributes](#attributes)
+* [Types](#types)
+* [Evolutions](#evolutions)
+* [Misc](#misc)
+* [Awakenings](#awakenings)
+* [Attributes](#attributes)
 
 
 
@@ -95,6 +91,17 @@ Jump to:
 | Awoken    | `awoken`                   |
 | Enhance   | `enhance`, `fodder`, `enh` |
 | Vendor    | `vendor`, `redeemable`     |
+
+### Misc
+
+| Meaning      | Tokens          |
+|--------------|-----------------|
+| Chibi        | `chibi`, `mini` |
+| Farmable     | `farmable`      |
+| REM          | `rem`           |
+| MP           | `mp`            |
+| In JP Server | `jp`            |
+| In NA Server | `na`            |
 
 ### Awakenings
 
@@ -176,18 +183,7 @@ Jump to:
 | Water Combo Enhance     | `ccb`                                     |
 | Wood Combo Enhance      | `ccg`                                     |
 | Light Combo Enhance     | `ccl`                                     |
-| Dark Combo Enhance      | `ccd`                                     |
-
-### Misc
-
-| Meaning      | Tokens             |
-|--------------|--------------------|
-| Chibi        | `chibi`, `mini`    |
-| Farmable     | `farmable`, `nrem` |
-| REM          | `rem`              |
-| MP           | `mp`               |
-| In JP Server | `jp`               |
-| In NA Server | `na`               |### Attributes
+| Dark Combo Enhance      | `ccd`                                     |### Attributes
 
 | Meaning     | Tokens                                                                                                                                                              |
 |-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
