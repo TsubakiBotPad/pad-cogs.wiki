@@ -6,3 +6,4 @@ See: [menu-rewrite](https://github.com/TsubakiBotPad/pad-cogs/issues?q=label%3Am
 * ~~Per-user color setting for donors???~~
 * ~~Make it work in DM where the user has to clear their own reactions - [#452](https://github.com/TsubakiBotPad/pad-cogs/issues/452)~~
 * Optional? Automatic "pagification" of individual fields (or pagify=false that says "sorry this field is too long" when it tries to print)
+* HighlightableLinks supports evo type page
