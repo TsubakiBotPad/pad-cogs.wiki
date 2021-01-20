@@ -46,7 +46,7 @@ If you want help with running `^id` queries, one of the best ways is to run the 
 Both name tokens and manual tokens fall into the "name of the monster" category, but manual tokens are treated with higher priority. Reading these reports will make you an expert in no time at all!
 
 ## Available modifiers
-Please note that the rest of the article below this is automatically generated. If you want to make any edit to it, please [open an issue](https://github.com/TsubakiBotPad/pad-cogs/issues/new) and suggest it to us so that we can edit our code! If you just edit by hand, it **will be overwritten** the next time we generate the section! (Edits to the article *above* this section are welcome!)
+Please note that the rest of the article below this is automatically generated with the command `^exportmodifiers`. If you want to make any edit to it, please [open an issue](https://github.com/TsubakiBotPad/pad-cogs/issues/new) and suggest it to us so that we can edit our code! If you just edit by hand, it **will be overwritten** the next time we generate the section! (Edits to the article *above* this section are welcome!)
 
 
 Jump to:
@@ -63,19 +63,19 @@ Jump to:
 
 ### Evolutions
 
-| Meaning            | Tokens                                         |
-|--------------------|------------------------------------------------|
-| Base               | `base`                                         |
-| Evolved            | `evo`, `evolved`                               |
-| Ulimate            | `uvo`, `ult`, `ultimate`, `uevo`               |
-| Super Ultimate     | `uuvo`, `uult`, `uultimate`, `uuevo`, `suvo`   |
-| Transform          | `transform`, `trans`, `transformed`            |
-| Awoken             | `awoken`, `awo`, `a`                           |
-| Mega Awoken        | `mega`, `mawoken`, `mawo`, `ma`, `mega awoken` |
-| Reincarnated       | `revo`, `reincarnated`                         |
-| Super Reincarnated | `srevo`, `super`, `sr`, `super reincarnated`   |
-| Pixel              | `pixel`, `p`, `dot`, `px`                      |
-| Nonpixel           | `nonpixel`, `np`                               |
+| Meaning            | Tokens                                        |
+|--------------------|-----------------------------------------------|
+| Base               | `base`                                        |
+| Evolved            | `evo`, `evolved`                              |
+| Ulimate            | `uvo`, `ult`, `ultimate`, `uevo`              |
+| Super Ultimate     | `uuvo`, `uult`, `uultimate`, `uuevo`, `suvo`  |
+| Transform          | `transform`, `trans`, `transformed`           |
+| Awoken             | `awoken`, `awo`, `a`                          |
+| Mega Awoken        | `mega`, `mawoken`, `mawo`, `ma`, `megaawoken` |
+| Reincarnated       | `revo`, `reincarnated`, `rv`                  |
+| Super Reincarnated | `srevo`, `super`, `sr`, `superreincarnated`   |
+| Pixel              | `pixel`, `p`, `dot`, `px`                     |
+| Nonpixel           | `nonpixel`, `np`                              |
 
 ### Types
 
@@ -96,14 +96,16 @@ Jump to:
 
 ### Misc
 
-| Meaning      | Tokens          |
-|--------------|-----------------|
-| Chibi        | `chibi`, `mini` |
-| Farmable     | `farmable`      |
-| REM          | `rem`           |
-| MP           | `mp`            |
-| In JP Server | `jp`            |
-| In NA Server | `na`            |
+| Meaning           | Tokens          |
+|-------------------|-----------------|
+| Chibi             | `chibi`, `mini` |
+| Farmable          | `farmable`      |
+| REM               | `rem`           |
+| MP                | `mp`            |
+| In JP Server      | `injp`          |
+| In NA Server      | `inna`          |
+| Only in JP Server | `jp`            |
+| Only in NA Server | `na`            |
 
 ### Awakenings
 
