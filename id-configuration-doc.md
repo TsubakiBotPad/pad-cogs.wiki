@@ -2,7 +2,13 @@ The [id configuration doc](https://docs.google.com/spreadsheets/d/1EoZJ3w5xsXZ67
 
 ## Treenames
 
-Treenames (previously called "basenames") apply the name to **every single card in the tree**. This is what will be used most of the time.
+Treenames (previously called "basenames") apply the name to **every single card in the tree**. This is what will be used most of the time. Treenames cause the tree in question to have higher priority with the name in question than anything else in the game (except for other trees sharing the same manual treename, if applicable).
+
+### Examples
+
+* A standard example: `qilindra` is a treename for `Seven-Star Beast, Qilin Dragon`; this name is way too far away for nearest-matching to do its thing, and we want to be able to run `^id qilindra` and pull up Qilin Dragon.
+* Fallen Angel Lucifer and Archangel Lucifer share the treename `Luci`. Their unique treenames are `aaluci` and `faluci`.
+* `xm`, `hel`, and `cloud` are treenames for `xiang mei`, `hel`, and `cloud` from Final Fantasy collab, to override conflicts with the modifiers for Christmas, heart el, and cloud resist awakening, respectively.
 
 ## Nicknames
 Nicknames are added to individual cards. Like treenames, nicknames give a higher priority to cards with them when they are searched.
