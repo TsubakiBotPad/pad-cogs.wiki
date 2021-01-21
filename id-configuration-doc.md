@@ -1,4 +1,4 @@
-The [id configuration doc](https://docs.google.com/spreadsheets/d/1EoZJ3w5xsXZ67kmarLE4vfrZSIIIAfj04HXeZVST3eY/edit#gid=0) is maintained by bot admins to provide some useful manual overrides to the automatic process of configuring `id`. It has several tabs, each of which has a distinct purpose.
+The [id configuration doc](https://docs.google.com/spreadsheets/d/1EoZJ3w5xsXZ67kmarLE4vfrZSIIIAfj04HXeZVST3eY/edit#gid=0) is maintained by Tsubaki admins to provide some useful manual overrides to the automatic process of configuring `id`. It has several tabs, each of which has a distinct purpose.
 
 ## Treenames
 
