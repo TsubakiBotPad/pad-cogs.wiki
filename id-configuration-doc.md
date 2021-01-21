@@ -29,7 +29,7 @@ Name tokens can be added to a card JUST to inform what should be fluff tokens & 
 
 ## NameTokenAliases
 
-This tab is like "autocomplete." It should be used for name tokens that we want to be consistently aliased whenever the name shows up. For example, `kami` is always short for `kamimusubi`, and `ama` is always short for `amaterasu`, both in the GFE/pantheon forms of these cards, and the seasonal versions, etc. This sheet basically allows us to avoid making lots of individual nicknames for cards.
+This tab is like "autocomplete." It should be used for name tokens that we want to be consistently aliased whenever the name shows up. For example, `kami` is always short for `kamimusubi`, and `ama` is always short for `amaterasu`, both in the GFE/pantheon forms of these cards, and the seasonal versions, etc. This sheet basically allows us to avoid making lots of individual treenames for cards.
 
 ## SeriesNames
 
