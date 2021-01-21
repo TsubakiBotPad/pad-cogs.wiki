@@ -4,6 +4,8 @@ The [id configuration doc](https://docs.google.com/spreadsheets/d/1EoZJ3w5xsXZ67
 
 Treenames (previously called "basenames") apply the name to **every single card in the tree**. This is what will be used most of the time. Treenames cause the tree in question to have higher priority with the name in question than anything else in the game (except for other trees sharing the same manual treename, if applicable).
 
+To add a treename, use the id number of the _base_ monster in the tree.
+
 ### Examples
 
 * A standard example: `qilindra` is a treename for `Seven-Star Beast, Qilin Dragon`; this name is way too far away for nearest-matching to do its thing, and we want to be able to run `^id qilindra` and pull up Qilin Dragon.
