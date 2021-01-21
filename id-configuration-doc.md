@@ -5,13 +5,16 @@ The [id configuration doc](https://docs.google.com/spreadsheets/d/1EoZJ3w5xsXZ67
 Treenames (previously called "basenames") apply the name to **every single card in the tree**. This is what will be used most of the time.
 
 ## Nicknames
+Nicknames are added to individual cards. Like treenames, nicknames give a higher priority to cards with them when they are searched.
 
-Nicknames are added to individual cards.
+### low_priority column
+Name tokens can be added to a card JUST to inform what should be fluff tokens & what should be name tokens. As such, you can specify `low_priority` to say, "don't give this card higher priority than others with this name, I'm just informing about fluff tokens!"
 
 ### Examples
 
 * Fixing Winged Dragon because he is in the same tree as Dark Magician Girl: We give a nickname of `winged dragon` both to Winged Dragon (5810) and Winged Dragon equip (5810). (The same nickname is used in both cases; the modifier will be used to look up the equip.)
 * `alb` and `acc` are given as nicknames for Awoken Liu Bei and Awoken Cao Cao, respectively, since these abbreviations refer to the specific evos in the trees. Note, however, that this comes at a price: queries like `base alb` cannot be resolved.
+* `lampeid` is added to 5984, `mighty lancer, lampeid` with low priority = yes. This way, `lampeid` becomes a name token, but the transformed version, 5985, is still the higher-priority version of the card.
 
 ### Counterexamples
 
