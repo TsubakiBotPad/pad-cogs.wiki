@@ -17,3 +17,18 @@ Nicknames are added to individual cards.
 
 * BGoemon should NOT be added as a nickname for Beach Goemon. This should be a treename, even though his tree contains only one member. This is because if he ever got an evo, we would want to do things like `base bgoemon`, `equip bgoemon`, etc.
 * In the above example, we would NOT add `equip winged dragon` as a nickname, because `equip` is a modifier. We just add `winged dragon` as the nickname, and allow `equip` to function normally as a modifier in the search.
+
+## NameTokenAliases
+
+This tab is like "autocomplete." It should be used for name tokens that we want to be consistently aliased whenever the name shows up. For example, `kami` is always short for `kamimusubi`, and `ama` is always short for `amaterasu`, both in the GFE/pantheon forms of these cards, and the seasonal versions, etc. This sheet basically allows us to avoid making lots of individual nicknames for cards.
+
+## SeriesNames
+
+This tab lets us give names of series. Note that the full official name of a series is always automatically added, so we do not need to put that into column 2.
+
+* Column 1: The internal numerical id of the series
+* Column 2: The nickname we are adding
+* Column 3: Not used by the software, but the name of the series/pantheon, for our reference
+* Column 4: Optional comment
+
+Remember series names can be used as modifiers, and also a query does not require any non-modifier token, so for example `^id b samurai iii` is a valid query, as is `^id dbdc ideal`, so we want to support a wide range of queries here, but try not to go too overboard.
