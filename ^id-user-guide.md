@@ -23,6 +23,7 @@ Jump to...
 3. You can now NEGATE modifiers! For example `^id bal -god mori` returns Awoken Mori (as opposed to revo, which would be returned by `^id bal mori`)
 4. You can do e.g. `^id revo 130` to get revo Hades
 5. The lookup is better in a lot of ways, and we've been able to remove a lot of manual configuration
+6. You can put `equip`, `assist`, or `eq` at the end of a query instead of before it (all other modifiers must be at the start of a query)
 
 ## Parts of a query
 A query has a few parts:
