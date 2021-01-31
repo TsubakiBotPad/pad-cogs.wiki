@@ -20,7 +20,7 @@ Jump to...
     * Awakenings (7c, fua, tpa, taperes, etc)
     * A lot more series than before (dbdc, mystics, etc - though it's not complete yet, we're working on it still)
     * Rarity - based on both the actual card, and the base of the tree (via either 7* or 7*b)
-3. You can now NEGATE modifiers! For example `^id bal -god mori` returns Awoken Mori (as opposed to revo, which would be returned by `^id bal mori)
+3. You can now NEGATE modifiers! For example `^id bal -god mori` returns Awoken Mori (as opposed to revo, which would be returned by `^id bal mori`)
 4. You can do e.g. `^id revo 130` to get revo Hades
 5. The lookup is better in a lot of ways, and we've been able to remove a lot of manual configuration
 
