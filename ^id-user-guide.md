@@ -26,7 +26,8 @@ Jump to...
 6. You can put `equip`, `assist`, or `eq` at the end of a query instead of before it (all other modifiers must be at the start of a query)
 
 ## Parts of a query
-A query has a few parts:
+**With the exception of `equip` and its synonyms, all modifier tokens must come BEFORE all name tokens.**
+
 1. Modifiers (optional) - you can specify 0 or more modifiers. These can include:
     * Attributes - `r` or `rl` or `r/l` etc are supported.
     * Types - `god`, `attacker`, etc are supported
