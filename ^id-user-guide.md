@@ -25,6 +25,17 @@ Jump to...
 5. The lookup is better in a lot of ways, and we've been able to remove a lot of manual configuration
 6. You can put `equip`, `assist`, or `eq` at the end of a query instead of before it (all other modifiers must be at the start of a query)
 
+## Example queries
+* `^id 7*b red mystic` -> Seina
+* `^id 6659 equip` -> Seina equip
+* `^id dragonkiller sb equip` -> Seina equip
+* `^id g great witch ii` -> Aljae
+* `^id b sam iii equip` -> Uesugi Kenshin equip
+* `^id bb 7c vdp kamen` -> Blades
+* `^id -rem ilmina` -> D Ilmina
+* `^id story haku` -> Story Haku
+* `^id gh -chibi urd` -> Revo (not SRevo/Chibi) Gungho Urd
+
 ## Parts of a query
 **With the exception of `equip` and its synonyms, all modifier tokens must come BEFORE all name tokens.**
 
