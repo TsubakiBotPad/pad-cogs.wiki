@@ -39,6 +39,7 @@ Jump to...
 * `^id -vday valentine` -> Mai Valentine & Cyber Harpie Lady (you could also bring this up with `^id mai valentine` if you wanted)
 * `^id l relic -dyer` -> Lisheilla ("Oh my god I can't remember her name")
 * `^id dk lg pixel` -> Pixel Yang Guifei
+* `^id collab -l zeus` -> ???? I bet you have never heard of this card! Go try it out!
 
 ## Parts of a query
 **With the exception of `equip` and its synonyms, all modifier tokens must come BEFORE all name tokens.**
