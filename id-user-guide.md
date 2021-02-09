@@ -3,6 +3,7 @@ This guide is about `^id3`!!
 Jump to...
 
 * [Differences from ^id1](#differences-from-id1)
+* [Example queries](#example-queries)
 * [Parts of a query](#parts-of-a-query)
 * [Getting help](#getting-help)
 * [Available modifiers](#available-modifiers) - this is the part you will want to keep coming back to!
