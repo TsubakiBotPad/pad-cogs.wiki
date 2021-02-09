@@ -1,11 +1,11 @@
-## Cog user guides
+### Cog user guides
 * [[CRUD]]
 * [[id configuration doc]] - for Tsubaki admins
 * [[id user guide]]
 * [[PadEvents]]
 * [[PadGuideDb]]
 
-## Developer notes
+### Developer notes
 * [[Dadguide]]
 * [[Disambig Screen]]
 * [[id3 query types]]
