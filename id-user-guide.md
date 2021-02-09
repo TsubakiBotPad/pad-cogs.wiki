@@ -31,6 +31,7 @@ Jump to...
 * `^id 6659 equip` -> Seina equip
 * `^id dragonkiller sb equip` -> Seina equip
 * `^id g great witch ii` -> Aljae
+* `^id ?g sonia` -> Christmas Sonia
 * `^id b equip sam iii` -> Uesugi Kenshin equip
 * `^id bb 7c vdp kamen` -> Blades
 * `^id -rem ilmina` -> D Ilmina
