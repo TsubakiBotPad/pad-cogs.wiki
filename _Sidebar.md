@@ -1,1 +1,12 @@
-* [^id User Guide](https://github.com/TsubakiBotPad/pad-cogs/wiki/id-user-guide)
+## Cog user guides
+* [[CRUD]]
+* [[id configuration doc]] - for Tsubaki admins
+* [[id user guide]]
+* [[PadEvents]]
+* [[PadGuideDb]]
+
+## Developer notes
+* [[Dadguide]]
+* [[Disambig Screen]]
+* [[id3 query types]]
+* [[Updating Tsubaki after merging a PR]]
