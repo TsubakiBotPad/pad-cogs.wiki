@@ -1,0 +1,1 @@
+This page has moved! See [id-user-guide](https://github.com/TsubakiBotPad/pad-cogs/wiki/id-user-guide)
