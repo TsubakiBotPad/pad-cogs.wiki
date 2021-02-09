@@ -1,0 +1,1 @@
+* [^id User Guide](https://github.com/TsubakiBotPad/pad-cogs/wiki/id-user-guide)
