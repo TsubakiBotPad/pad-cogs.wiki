@@ -53,7 +53,6 @@ Jump to...
     * If you specify an id number along with evo type modifiers, the evo type modifiers will still apply.
 
 ## Getting help
-### idmeaning
 ### idhelp
 If you want help with running `^id` queries, one of the best ways is to run the command `^idhelp <monster id number>` and look at the lists of tokens. The tokens are divided into three classes:
 * Modifier tokens
