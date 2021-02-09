@@ -52,12 +52,25 @@ Jump to...
     * If you specify an id number along with evo type modifiers, the evo type modifiers will still apply.
 
 ## Getting help
+### idmeaning
+### idhelp
 If you want help with running `^id` queries, one of the best ways is to run the command `^idhelp <monster id number>` and look at the lists of tokens. The tokens are divided into three classes:
 * Modifier tokens
 * Name tokens
 * Manual tokens
 
 Both name tokens and manual tokens fall into the "name of the monster" category, but manual tokens are treated with higher priority. Reading these reports will make you an expert in no time at all!
+### idmeaning
+Wondering what a modifier token means in the `idhelp` report? Look it up with `^idmeaning`! You'll get its meaning as well as synonyms! For example, here's the report for `oe`:
+
+![image](https://user-images.githubusercontent.com/18037011/107306879-54a31f00-6a4b-11eb-97ee-fc981fc34c93.png)
+
+You can also look up name tokens. It will tell you what monsters have the name. Here's Haku:
+
+![image](https://user-images.githubusercontent.com/18037011/107306974-769ca180-6a4b-11eb-894a-f3937e4dbd98.png)
+
+### tracebackid
+If a query doesn't work as expected, you can also traceback your query, with `^tracebackid`. It will show you the breakdown of how your tokens matched into name & modifier categories, and what other matches scored equally, if any. You can then investigate these other matches further with `^idhelp` if you like, for even more `^id` fun!
 
 ## Available modifiers
 Please note that the rest of the article below this is automatically generated with the command `^exportmodifiers`. If you want to make any edit to it, please [open an issue](https://github.com/TsubakiBotPad/pad-cogs/issues/new) and suggest it to us so that we can edit our code! If you just edit by hand, it **will be overwritten** the next time we generate the section! (Edits to the article *above* this section are welcome!)
