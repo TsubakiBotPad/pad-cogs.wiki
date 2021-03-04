@@ -3,23 +3,34 @@ NOTE: The CRUD cog is only functional if you are running an instance of the offi
 The CRUD cog is a cog used to write to the SQL and JSON files that are exported with the Tsubaki pipeline.  Right now, it supports making edits to some fields of monsters and all fields of series.  
 
 # Series
-The CRUD cog allows for full operations on the series table.  While `timestamp` and `series_id` can't be changed or directly set, the other four fields can:
+The CRUD cog allows for full operations on the series and awoken_skills table.  The settable columns for each are:
 
-`name_en`, `name_ja`, `name_ko`, and `series_type`
+Series:
+* `name_en`, `name_ja`, `name_ko`, and `series_type`
+
+Awoken Skills:
+* `name_en`, `name_ja`, `name_ko`, `desc_en`, `desc_ja`, and `desc_ko`
 
 ### Search
-To search for a series, you simply write `^crud series search <query>`.  The bot will then show you all series that have the query string as a substring of the English or Japanese name.  This is very helpful to find a series' series_id
+To search within a table, you simply write `^crud <subcommand> search <query>`.  The bot will then show you all items that have the query string as a substring of the English or Japanese name.  This is very helpful to find a row's ID.
 
 ### Add
-The command to add a new series is `^crud series add <values>`.  The values field is written in key value pairs.  For example, if you wanted to add a series called "Test Series" with a series_type of "normal", you'd write `^crud series add name_en "Test Series" series_type "normal"`  The quotes can be omitted for any single-word value.
+The command to add a new row is `^crud <subcommand> add <values>`.  The values field is written in key value pairs.  For example, if you wanted to add a series called "Test Series" with a series_type of "normal", you'd write `^crud series add name_en "Test Series" series_type "normal"`  The quotes can be omitted for any single-word value.  
+
+Notes:
+* When adding an awoken skill, you must supply `awoken_skill_id`.
 
 ### Edit
-The syntax to edit a series is similar to `add` with the added field of the series_id. 
+The syntax to edit a series is similar to `add` with the added field of the id. 
  
-`^crud series edit <series_id> <values>`
+`^crud <subcommand> edit <id> <values>`
+
+Notes:
+* When adding an awoken skill, you may use the associated emoji name instead of the id.
+
 
 ### Delete
-This command can only be run by an owner, but the syntax is `^crud series delete <series_id>`
+To delete a row, use `^crud <subcommand> delete <id>`
 
 # Monsters
 Only two commands are supported to edit monsters: one to change a monster's English name override, and one to change its series.
