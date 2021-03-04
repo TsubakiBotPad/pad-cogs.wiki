@@ -18,7 +18,7 @@ To search within a table, you simply write `^crud <subcommand> search <query>`. 
 The command to add a new row is `^crud <subcommand> add <values>`.  The values field is written in key value pairs.  For example, if you wanted to add a series called "Test Series" with a series_type of "normal", you'd write `^crud series add name_en "Test Series" series_type "normal"`  The quotes can be omitted for any single-word value.  
 
 Notes:
-* When adding an awoken skill, you must supply `awoken_skill_id`.
+* When adding an awoken skill, you must supply an `awoken_skill_id`.
 
 ### Edit
 The syntax to edit a series is similar to `add` with the added field of the id. 
