@@ -1,6 +1,6 @@
 NOTE: The CRUD cog is only functional if you are running an instance of the official pipeline. In Tsubaki, these commands *only* work in the `#monster-pipeline-editing` channel in the official Tsubaki server, and it's recommended that you set up similar gating in your own instance for record-keeping purposes.
 
-The CRUD cog is a cog used to write to the SQL and JSON files that are exported with the Tsubaki pipeline.  Right now, it supports making edits to some fields of monsters and all fields of series.  
+The CRUD cog is a cog used to write to the SQL and JSON files that are exported with the Tsubaki pipeline.  Right now, it supports making edits to some fields of monsters and all fields of series and awoken_skills.  
 
 # Editing Tables
 The CRUD cog allows for full operations on the series and awoken_skills table.  The settable columns for each are:
