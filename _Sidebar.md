@@ -2,6 +2,7 @@
 * [[CRUD]]
 * [[id configuration doc]] - for Tsubaki admins
 * [[id user guide]]
+* [[Evolutions mini view]]
 * [[PadEvents]]
 * [[PadGuideDb]]
 
