@@ -1,5 +1,5 @@
 ## ⌊Floor⌋ & ⌈Ceiling⌉
-In the evolutions view, we the [mathematical floor and ceiling notation](https://en.wikipedia.org/wiki/Floor_and_ceiling_functions) to show you a bit of information about the tree.
+In the evolutions view, we use the [mathematical floor and ceiling notation](https://en.wikipedia.org/wiki/Floor_and_ceiling_functions) to show you a bit of information about the tree.
 
 * ⌊Irreversible evos⌋ are shown using the floor notation: The intuition is that the levels reset, making things go down.
 * ⌈Equip evos⌉ are shown using the ceiling notation: Equips go on top of cards.
