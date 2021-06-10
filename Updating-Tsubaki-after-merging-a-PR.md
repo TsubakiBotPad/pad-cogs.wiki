@@ -9,3 +9,9 @@ If you want to update a single cog the process is slightly more annoying:
 * First download the updated repo with `^repo update pad` or `^repo update misc` depending where the PR was from
 * Then update the specific cog or cogs with `^cog update $cogname`, for example `^cog update dadguide`. Do NOT type `^cog update` without an argument as this will immediately update all cogs!!!!!!!!!!! (what an utterly terrible design decision)
 * If you updated `dadguide` then see above for updating the rest of the cogs that depend on dadguide
+
+## Updating a cog & a library when the library had a breaking change
+
+1. pipupdate the library
+2. Use cog update, do NOT reload the cog!!! (Press X when it asks you)
+3. Restart the bot; this will reload the changes from steps 1 & 2 at the same time, hooray
