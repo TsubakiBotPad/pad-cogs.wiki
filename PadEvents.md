@@ -1,6 +1,14 @@
 ## Autoeventpings (AEP)
 Warning: Some of the names especially for 0-stamina dungeons that Gungho uses might not be what you guess they are!! Please use `^eventsna` to see what the Tsubaki internal name of a dungeon is prior to setting up your pings, or use a short search string such as `Unma` and err on the side of false positives!
 
+Tl;Dr:
+
+1. Use `^autoeventping add` to create a "key" with no other information. For example, `^autoeventping add diamonddra`
+2. Use `^autoeventping set` with your key to set up the search string. For example, `^autoeventping set searchstr diamonddra Revenge of the king diamond dragons`
+3. Use `^autoeventping set` with your key to set the rest of the params as needed. If you type `^autoeventping set` with no other text, you can see all available params.
+
+Long:
+
 To set up auto event pings, you must be a mod in a server; you can if you want set up a personal server with just you and Tsubaki, or with just you, some friends, and Tsubaki. To add a new `autoeventping`, run `^autoeventping add` (you can also type `^aep`, it's aliased). The first argument you give is a `key`, which is the name of your autoeventping, and is how you will refer to it in the future whenever you need to add or update any information. If you want, you can just run `^autoeventping add keyname` with no other information now, and add the rest of the parameters later, otherwise you can do a "quick add" where you set the server (na/jp/kr), search string (must be in quotes), and red/blue/green roles for it to ping.
 
 Once you've set up your key, you can now use `^autoeventping set keyname` to configure your ping the rest of the way. There's a bunch of options, but you don't have to set them all! It's flexible in case you want to split out the channels for red/blue/green pings to be different, and you can choose to set only one (or two) of the three roles in case you're in a personal server. The requried parameters are:
