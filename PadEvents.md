@@ -5,7 +5,7 @@ Tl;Dr:
 
 1. Use `^autoeventping add` to create a "key" with no other information. For example, `^autoeventping add diamonddra`
 2. Use `^autoeventping set` with your key to set up the search string. For example, `^autoeventping set searchstr diamonddra Revenge of the king diamond dragons`
-3. Use `^autoeventping set` with your key to set the rest of the params as needed. If you type `^autoeventping set` with no other text, you can see all available params.
+3. Use `^autoeventping set` with your key to set the rest of the params as needed. If you type `^autoeventping set` with no other text, you can see all available params. Note that you can only set one parameter at a time.
 4. All auto event pings start out as disabled. You will have to enable your key after you're done configuring it!
 
 Long:
