@@ -36,7 +36,7 @@ To delete a row, use `^crud <subcommand> delete <id>`
 Only two commands are supported to edit monsters: one to change a monster's English name override, and one to change its series.
 
 ### Series
-To change a monster's series, first find the series id via `^crud series search` and then run `^crud editmonsseries <monster_id> <series_id>`
+To change a monster's series, first find the series id via `^crud series search` and then run `^crud editmonsseries <monster_id> <series_id>`. You can also locate the series ID using `^debugid` and then looking at the modifier `seriesXXX`.
 
 ### Name Override
 To change a monster's English name override for translation purposes, the command is `^crud editmonsname <monster_id> <translation>`.  The translation shouldn't be surrounded by quotes, even if there are spaces in it.  Once a monster gets an official English language translation, you can remove the custom translation via `^crud editmonsname <monster_id> none`.
