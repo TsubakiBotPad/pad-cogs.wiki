@@ -1,5 +1,5 @@
-| Keyboard                | iOS Builtin | SwiftKey™ | Google | Samsung |
-|-------------------------|:-----------:|:---------:|:------:|:-------:|
-| autocorrects id to I'd  |      ❌      |     ✅     |    ❌   |    ❌    |
-| auto-adds space after . |      ❌      |     ❌     |    ❌   |    ✅    |
-| auto-adds space after , |      ❌      |     ❌     |    ❌   |    ❌    |
+| Keyboard                  | iOS Builtin | SwiftKey™ | Google | Samsung |
+|---------------------------|:-----------:|:---------:|:------:|:-------:|
+| autocorrects id to I'd    |      ❌      |     ✅     |    ❌   |    ❌    |
+| auto-adds space after `.` |      ❌      |     ❌     |    ❌   |    ✅    |
+| auto-adds space after `,` |      ❌      |     ❌     |    ❌   |    ❌    |
