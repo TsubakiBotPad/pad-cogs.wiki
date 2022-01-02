@@ -1,7 +1,8 @@
 We will only collect data that you explicitly ask us to store, and only in cases that collecting this data is required in order to explicitly fulfill the purposes of the bot's functionality. Examples include:
-    * Texts of reminders that you set using `^remindme`
-    * Texts of todo list items that you set using `^todo`
-    * The results of your adpem rolls that you report to us using `^adpem`
+
+* Texts of reminders that you set using `^remindme`
+* Texts of todo list items that you set using `^todo`
+* The results of your adpem rolls that you report to us using `^adpem`
     
 We don't share your data with anyone except for you, with the exception of the `^adpem` command, which reports anonymized aggregated data on demand via the command `^adpem showstats`. Additional crowd-data-sourcing commands may be added in the future to the `crowddata` cog; if that happens, they'll always be communicated as clearly as `^adpem` is that we're sharing their data.
 
