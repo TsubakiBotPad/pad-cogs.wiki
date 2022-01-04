@@ -12,6 +12,5 @@ To delete all of your data, run the command `^mydata forgetme`. We run backups e
 
 * If we ever have to restore data from a backup, we will announce it in the [Tsubaki server](https://discord.gg/QCRxNtC)
 * In case of the rare chance that we had to restore data due to a crash after you deleted your data, you may repeat your data deletion a second time
-* While we will not help you manually restore your data, if you have significant concerns about deleting your data **and we performed a data restoration**, we will help you manually delete all copies of your data from all of our backups if needed
 
 If you have any questions or concerns, please ask us in our Tsubaki server: https://discord.gg/QCRxNtC
