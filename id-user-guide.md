@@ -1,30 +1,10 @@
 This guide is about `^id3`!!
 
 Jump to...
-
-* [Differences from ^id1](#differences-from-id1)
 * [Example queries](#example-queries)
 * [Parts of a query](#parts-of-a-query)
 * [Getting help](#getting-help)
 * [Available modifiers](#available-modifiers) - this is the part you will want to keep coming back to!
-
-## Differences from ^id1
-
-### Breaking changes
-1. You can no longer put "modifiers" attached to the name of the monster without a space. For example, you used to be able to query `ashiva` and get Awoken Shiva; this no longer works, you now need to write `a shiva` with a space. The same thing for like `ny ganesha` etc.
-2. The modifier `x` doesn't exist anymore for xmas cards, it's now `xm`. That's because `x` is used for null-main-attribute cards, and we can't have any overlapping modifiers.
-
-**New features**
-1. You can now specify **multiple modifiers** like in `^id2`! For example `^id base gh yomi` works! Or `^id l equip shelling ford`
-2. We have a TON of new modifiers (if you don't know what this means, see [next section](https://github.com/TsubakiBotPad/pad-cogs/wiki/%5Eid-User-guide))!
-    * Types (god, attacker, etc)
-    * Awakenings (7c, fua, tpa, taperes, etc)
-    * A lot more series than before (dbdc, mystics, etc - though it's not complete yet, we're working on it still)
-    * Rarity - based on both the actual card, and the base of the tree (via either 7* or 7*b)
-3. You can now NEGATE modifiers! For example `^id bal -god mori` returns Awoken Mori (as opposed to revo, which would be returned by `^id bal mori`)
-4. You can do e.g. `^id revo 130` to get revo Hades
-5. The lookup is better in a lot of ways, and we've been able to remove a lot of manual configuration
-6. You can put `equip`, `assist`, or `eq` at the end of a query instead of before it (all other modifiers must be at the start of a query)
 
 ## Example queries
 * `^id 7*b red mystic` -> Seina
