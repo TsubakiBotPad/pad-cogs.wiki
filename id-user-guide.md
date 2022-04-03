@@ -73,22 +73,35 @@ Jump to:
 
 
 
+Jump to:
+
+* [Types](#types)
+* [Evolutions](#evolutions)
+* [Misc](#misc)
+* [Awakenings](#awakenings)
+* [Series](#series)
+* [Attributes](#attributes)
+
+
+
+
+
 ### Evolutions
 
-| Meaning            | Tokens                                        |
-|--------------------|-----------------------------------------------|
-| Base               | `base`                                        |
-| Evolved            | `evo`, `evolved`                              |
-| Ulimate            | `uvo`, `ult`, `ultimate`, `uevo`              |
-| Super Ultimate     | `uuvo`, `uult`, `uultimate`, `uuevo`, `suvo`  |
-| Base Transform     | `transformbase`, `transbase`                  |
-| Transform          | `transform`, `trans`, `transformed`           |
-| Awoken             | `awoken`, `awo`, `a`                          |
-| Mega Awoken        | `mega`, `mawoken`, `mawo`, `ma`, `megaawoken` |
-| Reincarnated       | `revo`, `reincarnated`, `rv`                  |
-| Super Reincarnated | `srevo`, `super`, `sr`, `superreincarnated`   |
-| Pixel              | `pixel`, `p`, `dot`, `px`                     |
-| Nonpixel           | `nonpixel`, `np`                              |
+| Meaning            | Tokens                                                   |
+|--------------------|----------------------------------------------------------|
+| Base               | `base`                                                   |
+| Evolved            | `evo`, `evolved`                                         |
+| Ulimate            | `uvo`, `ult`, `ultimate`, `uevo`                         |
+| Super Ultimate     | `uuvo`, `uult`, `uultimate`, `uuevo`, `suvo`             |
+| Base Transform     | `transformbase`, `transbase`                             |
+| Transform          | `transform`, `trans`, `transformed`, `xf`, `xform`, `tf` |
+| Awoken             | `awoken`, `awo`, `a`                                     |
+| Mega Awoken        | `mega`, `mawoken`, `mawo`, `ma`, `megaawoken`            |
+| Reincarnated       | `revo`, `reincarnated`, `rv`                             |
+| Super Reincarnated | `srevo`, `super`, `sr`, `superreincarnated`              |
+| Pixel              | `pixel`, `p`, `dot`, `px`                                |
+| Nonpixel           | `nonpixel`, `np`                                         |
 
 ### Types
 
@@ -109,363 +122,375 @@ Jump to:
 
 ### Misc
 
-| Meaning                     | Tokens                  |
-|-----------------------------|-------------------------|
-| Chibi                       | `chibi`, `mini`         |
-| Story                       | `story`                 |
-| Farmable                    | `farmable`              |
-| Tradeable                   | `tradeable`, `tradable` |
-| REM                         | `rem`                   |
-| MP                          | `mp`                    |
-| In JP Server                | `injp`                  |
-| In NA Server                | `inna`                  |
-| Only in JP Server           | `jp`                    |
-| Only in NA Server           | `na`                    |
-| Metaseries: REGULAR         | `regular`               |
-| Metaseries: Event           | `event`                 |
-| Metaseries: Seasonal        | `seasonal`              |
-| Metaseries: Collab          | `collab`                |
-| Newest monster in series    | `new`                   |
-| Grants an orb skin          | `orbskin`               |
-| Animated monster            | `animated`              |
-| Exchangable for vendor mats | `medal`, `shop`         |
+| Meaning                                       | Tokens                   |
+|-----------------------------------------------|--------------------------|
+| Chibi                                         | `chibi`, `mini`          |
+| Story                                         | `story`                  |
+| Farmable                                      | `farmable`               |
+| Tradeable                                     | `tradeable`, `tradable`  |
+| In REM                                        | `rem`                    |
+| In PEM                                        | `pem`                    |
+| In AdPEM                                      | `adpem`, `adpem`         |
+| This evo is in AdPEM                          | `invem`, `inadpem`       |
+| MP                                            | `mp`                     |
+| In JP Server                                  | `injp`                   |
+| In NA Server                                  | `inna`                   |
+| Only in JP Server                             | `jp`                     |
+| Only in NA Server                             | `na`                     |
+| Metaseries: REGULAR                           | `regular`                |
+| Metaseries: Event                             | `event`                  |
+| Metaseries: Seasonal                          | `seasonal`               |
+| Metaseries: Collab                            | `collab`                 |
+| Newest monster in series                      | `new`                    |
+| Grants an orb skin                            | `orbskin`                |
+| Animated monster                              | `animated`               |
+| Exchangable for vendor mats                   | `medal`, `shop`          |
+| Exchangable for black medals                  | `blackmetal`             |
+| Currently exchangable in JP                   | `nowshopjp`, `shopnowjp` |
+| Currently exchangable in NA                   | `nowshopna`, `shopnowna` |
+| Currently exchangable in KR                   | `nowshopkr`, `shopnowkr` |
+| Permanently exchangable                       | `permshop`, `shopperm`   |
+| Temporarily exchangable at some point in time | `tempshop`, `shoptemp`   |
+| Has an evo gem                                | `hasgem`                 |
 
 ### Awakenings
 
-| Meaning                 | Tokens                                    |
-|-------------------------|-------------------------------------------|
-| Enhanced HP             | `hp+`, `hp`                               |
-| Enhanced Attack         | `atk+`, `atk`                             |
-| Enhanced Recovery       | `rcv+`, `rcv`                             |
-| Reduce Fire Damage      | `elresr`, `elres`                         |
-| Reduce Water Damage     | `elresb`, `elres`                         |
-| Reduce Wood Damage      | `elresg`, `elres`                         |
-| Reduce Light Damage     | `elresl`, `elres`                         |
-| Reduce Dark Damage      | `elresd`, `elres`                         |
-| Auto-Recover            | `autoheal`                                |
-| Resistance-Bind         | `unbindable`, `bindres`                   |
-| Resistance-Blind        | `resb`                                    |
-| Resistance-Jammers      | `resj`                                    |
-| Resistance-Poison       | `resp`                                    |
-| Enhanced Fire Orbs      | `oer`, `oe`                               |
-| Enhanced Water Orbs     | `oeb`, `oe`                               |
-| Enhanced Wood Orbs      | `oeg`, `oe`                               |
-| Enhanced Light Orbs     | `oel`, `oe`                               |
-| Enhanced Dark Orbs      | `oed`, `oe`                               |
-| Extended Move Time      | `te`, `finger`                            |
-| Recover Bind            | `bindrcv`, `bindclear`, `rowclear`        |
-| Skill Boost             | `sb`                                      |
-| Enhanced Fire Att.      | `rowr`, `row`                             |
-| Enhanced Water Att.     | `rowb`, `row`                             |
-| Enhanced Wood Att.      | `rowg`, `row`                             |
-| Enhanced Light Att.     | `rowl`, `row`                             |
-| Enhanced Dark Att.      | `rowd`, `row`                             |
-| Two-Pronged Attack      | `tpa`, `pronged`                          |
-| Resistance-Skill Bind   | `sbr`                                     |
-| Enhanced Heal Orbs      | `htpa`, `oeh`                             |
-| Multi Boost             | `multi`, `mb`                             |
-| Dragon Killer           | `dragonkiller`, `dk`, `drk`, `killer`     |
-| God Killer              | `godkiller`, `gk`, `gok`, `killer`        |
-| Devil Killer            | `devilkiller`, `vk`, `dek`, `killer`      |
-| Machine Killer          | `machinekiller`, `mk`, `mak`, `killer`    |
-| Balanced Killer         | `balancedkiller`, `bk`, `bak`, `killer`   |
-| Attacker Killer         | `attackerkiller`, `ak`, `aak`, `killer`   |
-| Physical Killer         | `physicalkiller`, `pk`, `phk`, `killer`   |
-| Healer Killer           | `healerkiller`, `hk`, `hek`, `killer`     |
-| Evo Killer              | `evokiller`, `evok`, `a2killer`           |
-| Awaken Killer           | `awokenkiller`, `awok`, `a2killer`        |
-| Enhance Killer          | `enhancekiller`, `enhk`, `a2killer`       |
-| Redeemable Killer       | `vendorkiller`, `vendork`, `a2killer`     |
-| Enhanced Combos         | `7c`                                      |
-| Guard Break             | `gb`                                      |
-| Bonus Attack            | `fua`                                     |
-| Enhanced Team HP        | `teamhp`, `thp`                           |
-| Enhanced Team Recovery  | `teamrcv`, `trcv`                         |
-| Damage Void Piercer     | `vdp`                                     |
-| Awoken Assist           | `equip`, `assist`, `eq`                   |
-| Super Bonus Attack      | `sfua`                                    |
-| Skill Charge            | `rainbowhaste`, `skillcharge`, `hasteawo` |
-| Resistance-Bind+        | `unbindable`, `bindres`                   |
-| Extended Move Time+     | `te+`, `te`, `finger+`, `finger`          |
-| Resistance-Clouds       | `cloudres`, `cloud`                       |
-| Resistance-Immobility   | `taperes`, `tape`                         |
-| Skill Boost+            | `sb+`, `sb`                               |
-| 80% or more HP Enhanced | `>80`, `highhp`                           |
-| 50% or less HP Enhanced | `<50`, `lowhp`                            |
-| [L] Heal Matching       | `elshield`, `elh`, `hel`                  |
-| [L] Increased Attack    | `el`                                      |
-| Super Enhanced Combos   | `10c`                                     |
-| Combo Orbs              | `co`, `corb`                              |
-| Skill Voice             | `voice`                                   |
-| Dungeon Bonus           | `dgbonus`, `dgboost`                      |
-| Reduced HP              | `hp-`                                     |
-| Reduced Attack          | `atk-`                                    |
-| Reduced Recovery        | `rcv-`                                    |
-| Resistance-Blind+       | `resb+`, `b+`                             |
-| Resistance-Jammers+     | `resj+`, `j+`                             |
-| Resistance-Poison+      | `resp+`, `p+`                             |
-| Blessing of Jammers     | `jblessing`, `sfj`, `jsurge`              |
-| Blessing of Poison Orbs | `pblessing`, `sfp`, `psurge`              |
-| Fire Combo Enhance      | `ccr`, `cc`                               |
-| Water Combo Enhance     | `ccb`, `cc`                               |
-| Wood Combo Enhance      | `ccg`, `cc`                               |
-| Light Combo Enhance     | `ccl`, `cc`                               |
-| Dark Combo Enhance      | `ccd`, `cc`                               |
-| Cross Attack            | `crossattack`, `crossblind`               |
+| Meaning                 | Tokens                                                      |
+|-------------------------|-------------------------------------------------------------|
+| Enhanced HP             | `hp+`, `hp`                                                 |
+| Enhanced Attack         | `atk+`, `atk`                                               |
+| Enhanced Recovery       | `rcv+`, `rcv`                                               |
+| Reduce Fire Damage      | `elresr`, `elres`                                           |
+| Reduce Water Damage     | `elresb`, `elres`                                           |
+| Reduce Wood Damage      | `elresg`, `elres`                                           |
+| Reduce Light Damage     | `elresl`, `elres`                                           |
+| Reduce Dark Damage      | `elresd`, `elres`                                           |
+| Auto-Recover            | `autoheal`                                                  |
+| Resistance-Bind         | `unbindable`, `bindres`                                     |
+| Resistance-Blind        | `resb`, `bres`                                              |
+| Resistance-Jammers      | `resj`, `jres`                                              |
+| Resistance-Poison       | `resp`, `pres`                                              |
+| Enhanced Fire Orbs      | `oer`, `oe`                                                 |
+| Enhanced Water Orbs     | `oeb`, `oe`                                                 |
+| Enhanced Wood Orbs      | `oeg`, `oe`                                                 |
+| Enhanced Light Orbs     | `oel`, `oe`                                                 |
+| Enhanced Dark Orbs      | `oed`, `oe`                                                 |
+| Extended Move Time      | `te`, `finger`                                              |
+| Recover Bind            | `bindrcv`, `bindclear`, `rowclear`                          |
+| Skill Boost             | `sb`                                                        |
+| Enhanced Fire Att.      | `rowr`, `row`                                               |
+| Enhanced Water Att.     | `rowb`, `row`                                               |
+| Enhanced Wood Att.      | `rowg`, `row`                                               |
+| Enhanced Light Att.     | `rowl`, `row`                                               |
+| Enhanced Dark Att.      | `rowd`, `row`                                               |
+| Two-Pronged Attack      | `tpa`, `pronged`                                            |
+| Resistance-Skill Bind   | `sbr`                                                       |
+| Enhanced Heal Orbs      | `htpa`, `oeh`                                               |
+| Multi Boost             | `multi`, `mb`                                               |
+| Dragon Killer           | `dragonkiller`, `dk`, `drk`, `killer`                       |
+| God Killer              | `godkiller`, `gk`, `gok`, `killer`                          |
+| Devil Killer            | `devilkiller`, `vk`, `dek`, `killer`                        |
+| Machine Killer          | `machinekiller`, `mk`, `mak`, `killer`                      |
+| Balanced Killer         | `balancedkiller`, `bk`, `bak`, `killer`                     |
+| Attacker Killer         | `attackerkiller`, `ak`, `aak`, `killer`                     |
+| Physical Killer         | `physicalkiller`, `pk`, `phk`, `killer`                     |
+| Healer Killer           | `healerkiller`, `hk`, `hek`, `killer`                       |
+| Evo Killer              | `evokiller`, `evok`, `a2killer`                             |
+| Awaken Killer           | `awokenkiller`, `awok`, `a2killer`                          |
+| Enhance Killer          | `enhancekiller`, `enhk`, `a2killer`                         |
+| Redeemable Killer       | `vendorkiller`, `vendork`, `a2killer`                       |
+| Enhanced Combos         | `7c`                                                        |
+| Guard Break             | `guardbreak`, `gbr`                                         |
+| Bonus Attack            | `fua`                                                       |
+| Enhanced Team HP        | `teamhp`, `thp`                                             |
+| Enhanced Team Recovery  | `teamrcv`, `trcv`                                           |
+| Damage Void Piercer     | `vdp`, `box`                                                |
+| Awoken Assist           | `equip`, `assist`, `eq`                                     |
+| Super Bonus Attack      | `sfua`                                                      |
+| Skill Charge            | `rainbowhaste`, `skillcharge`, `hasteawo`                   |
+| Resistance-Bind+        | `unbindable`, `bindres`                                     |
+| Extended Move Time+     | `te+`, `te`, `finger+`, `finger`                            |
+| Resistance-Clouds       | `cloudres`, `cloud`                                         |
+| Resistance-Immobility   | `taperes`, `tape`                                           |
+| Skill Boost+            | `sb+`, `sb`                                                 |
+| 50% or more HP Enhanced | `>80`, `highhp`                                             |
+| 50% or less HP Enhanced | `<50`, `lowhp`                                              |
+| [L] Heal Matching       | `elshield`, `elh`, `hel`                                    |
+| [L] Increased Attack    | `el`                                                        |
+| Super Enhanced Combos   | `10c`                                                       |
+| Combo Orbs              | `co`, `corb`                                                |
+| Skill Voice             | `voice`                                                     |
+| Dungeon Bonus           | `dgbonus`, `dgboost`, `dgb`, `dungeonboost`, `dungeonbonus` |
+| Reduced HP              | `hp-`                                                       |
+| Reduced Attack          | `atk-`                                                      |
+| Reduced Recovery        | `rcv-`                                                      |
+| Resistance-Blind+       | `resb+`, `b+`                                               |
+| Resistance-Jammers+     | `resj+`, `j+`                                               |
+| Resistance-Poison+      | `resp+`, `p+`                                               |
+| Blessing of Jammers     | `jblessing`, `sfj`, `jsurge`                                |
+| Blessing of Poison Orbs | `pblessing`, `sfp`, `psurge`                                |
+| Fire Combo Enhance      | `ccr`, `cc`                                                 |
+| Water Combo Enhance     | `ccb`, `cc`                                                 |
+| Wood Combo Enhance      | `ccg`, `cc`                                                 |
+| Light Combo Enhance     | `ccl`, `cc`                                                 |
+| Dark Combo Enhance      | `ccd`, `cc`                                                 |
+| Cross Attack            | `crossattack`, `crossblind`                                 |
+| 3-Color ATK Enhance     | `attr3`, `3attr`                                            |
+| 4-Color ATK Enhance     | `attr4`, `4attr`                                            |
+| 5-Color ATK Enhance     | `attr5`, `5attr`                                            |
+| Blob Match Boost        | `blobboost`, `blob`, `brickboost`, `brick`                  |
 
 ### Series
 
-| Meaning                           | Tokens                                                                                          |
-|-----------------------------------|-------------------------------------------------------------------------------------------------|
-| PAD Radar                         | `padradar`, `radar`, `padr`                                                                     |
-| Shaman King Collab                | `shamanking`, `shaman`, `sk`, `shamankingcollab`                                                |
-| Monster Hunter 4G Collab          | `monsterhunter4gcollab`                                                                         |
-| Misc Skill Up Monsters            | `miscskillupmonsters`                                                                           |
-| Japanese God II                   | `japanesegodii`, `jp2`, `japaneseii`, `japanese2`, `japanii`, `japan2`                          |
-| Monster Exchange                  | `exchange`, `monsterexchange`                                                                   |
-| Flower Dragon                     | `flowerdragon`                                                                                  |
-| DDQ Collab                        | `dbq`, `ddqcollab`                                                                              |
-| Resist Latent Tamadra             | `resistlatenttamadra`                                                                           |
-| Pepper Collab                     | `peppercollab`                                                                                  |
-| Indian God                        | `indian1`, `indiangod`, `india1`, `i1`, `indiani`, `ind1`                                       |
-| BLEACH Collab                     | `bleachcollab`, `bleach`                                                                        |
-| Mythical Beast                    | `mythicalbeast`                                                                                 |
-| Yokai Watch                       | `yokaiwatch`, `yokai`                                                                           |
-| Kinnikuman Collab                 | `kinnikumancollab`, `muscle`, `kinnikuman`                                                      |
-| KOF Collab                        | `kofcollab`, `kof`, `kingoffighters`                                                            |
-| Greco-Roman God                   | `grecoi`, `greek1`, `greco1`, `gr1`, `grecoromani`, `greco-romangod`, `grecoroman1`             |
-| Late Bloomer Dragon               | `latebloomerdragon`                                                                             |
-| Chinese God                       | `celestial`, `china`, `celestials`, `chinese`, `chinesegod`, `5e`, `5elements`                  |
-| PAD Academy                       | `padacademy`, `academy`, `school`, `gakuen`, `aca`, `acad`                                      |
-| Evo Material                      | `evomaterial`                                                                                   |
-| PAD Island                        | `island`, `padisland`, `beach`, `summer`                                                        |
-| Descended                         | `descended`                                                                                     |
-| Special Gift                      | `specialgift`                                                                                   |
-| GROOVE COASTER Collab             | `groovecoaster`, `groovecoastercollab`, `gc`                                                    |
-| Heroic God                        | `heroes`, `herogods`, `hero`, `heroicgod`                                                       |
-| Hello Kitty Collab                | `hellokitty`, `hellokittycollab`, `hk`, `kitty`                                                 |
-| Power Pros Collab                 | `baseball`, `powerproscollab`, `powerpro`                                                       |
-| Three Kingdoms                    | `threekingdom1`, `threekingdoms`, `3kingdom1`, `3k1`                                            |
-| Gungho Collab 2                   | `gh`, `gungho`, `gunghocollab2`                                                                 |
-| Final Fantasy Collab              | `finalfantasy`, `ff`, `finalfantasycollab`                                                      |
-| Duel Masters Collab               | `duelmaster`, `duelmasterscollab`                                                               |
-| Metal Dragon                      | `metaldragon`                                                                                   |
-| Attack Stance                     | `attackstance`                                                                                  |
-| Ragnarok Odyssey Ace Collab       | `roace`, `ragnarokodysseyacecollab`                                                             |
-| Saint Seiya Collab                | `saintseiyacollab`, `seiya`                                                                     |
-| Contract Dragonbound              | `contractdragonbound`, `gfe`, `festexclusive`                                                   |
-| Chimera                           | `chimera`                                                                                       |
-| Redeemable                        | `redeemable`                                                                                    |
-| Poring                            | `poring`                                                                                        |
-| Magician                          | `magician`                                                                                      |
-| Chaser                            | `chaser`                                                                                        |
-| Mystic Knight                     | `revoknight`, `mysticknight`, `knight`                                                          |
-| Dimension Dragon Caller           | `dimensiondragoncaller`, `gfe`, `festexclusive`                                                 |
-| Bikkuriman Collab                 | `bikkurimancollab`, `bikkuriman`                                                                |
-| Phantom Demon                     | `phantomdemon`, `gfe`, `festexclusive`                                                          |
-| Puzzle & Dragons Z Collab         | `puzzle&dragonszcollab`, `padz`, `padzdra`                                                      |
-| Demon Slayer                      | `demonslayer`, `slayer`, `kny`, `kimetsunoyaiba`, `kimetsu`                                     |
-| June Bride                        | `bride`, `junebride`, `wedding`                                                                 |
-| Baskin-Robbins Collab             | `baskin`, `31icecream`, `icecream`, `baskin-robbinscollab`, `baskinrobbins`                     |
-| Norse God                         | `norse`, `norsegods`, `norsegod`                                                                |
-| Clash of Clans Dungeon            | `coc`, `clashofclansdungeon`, `clashofclans`                                                    |
-| Mickey Mouse & Friends            | `disney`, `mickeymouse&friends`, `mickey`                                                       |
-| Kamen Rider                       | `kamenrider`, `kamen`                                                                           |
-| Grimoire                          | `grimoire`                                                                                      |
-| Toy Dragon                        | `toydragon`, `toydra`                                                                           |
-| Fist of the North Star            | `fist`, `fistofthenorthstar`, `fotns`                                                           |
-| Stone Dragon                      | `stonedragon`                                                                                   |
-| Egyptian God                      | `egyptian1`, `egyptiangod`, `egypt1`, `e1`                                                      |
-| Rurouni Kenshin Collab            | `rurounikenshincollab`, `kenshin`                                                               |
-| Fullmetal Alchemist Collab        | `fullmetal`, `fullmetalalchemist`, `fullmetalalchemistcollab`, `fma`                            |
-| HUNTER×HUNTER Collab              | `hunter×huntercollab`, `hxh`, `hunterxhunter`                                                   |
-| Draconic Orchestra                | `draconicorchestra`, `orch`, `orchestra`, `draconic`, `do`                                      |
-| Evolve Gem                        | `evogem`, `evolvegem`, `gem`                                                                    |
-| Samurai God III                   | `samuraiiii`, `samuraigodiii`, `sengoku3`, `sam3`, `samurai3`, `samuraigodsiii`, `samuraigods3` |
-| Golem                             | `golem`                                                                                         |
-| PAD Battle Tournament Collab      | `padbattletournamentcollab`                                                                     |
-| Cyber Dragon                      | `cyber`, `cyberdragon`, `cyberdra`                                                              |
-| Starter Dragon                    | `starterdragon`, `starterdra`, `starter`                                                        |
-| Arena Invade Equip Material       | `arenainvadeequipmaterial`                                                                      |
-| Angel II                          | `angels2`, `angel2`, `aa2`, `archangel2`, `angelii`                                             |
-| Kings & Queens                    | `kings&queens`, `gfe`, `festexclusive`                                                          |
-| CD Collab                         | `cdcollab`, `cd`, `crystaldefender`                                                             |
-| Sword Art Online                  | `swordart`, `swordartonline`, `sao`                                                             |
-| Constellation God II              | `mech2`, `cons2`, `stargod2`, `constellationgodii`, `constellation2`                            |
-| Pink REM                          | `pinkrem`                                                                                       |
-| Samurai God                       | `sami`, `samuraigodsi`, `sam1`, `samurai1`, `samurai`, `sengoku1`, `samuraigod`                 |
-| Shinra Bansho Collab              | `shinra`, `shinrabansho`, `shinrabanshocollab`                                                  |
-| Dragon Ball Collab                | `dragonballcollab`, `dbz`                                                                       |
-| Indian God II                     | `indiangodii`, `ind2`, `indianii`, `indian2`, `india2`, `i2`                                    |
-| Dragon Swordman                   | `dragonswordman`                                                                                |
-| Snow Globe Dragon                 | `globe`, `snowglobedragon`, `snowglobe`, `sg`                                                   |
-| GungHo Collab Pal Egg             | `gh`, `gunghocollabpalegg`, `ghpem`, `gungho`                                                   |
-| Chibi Collection                  | `chibicollection`, `chibi`, `small`                                                             |
-| Gungho Collab                     | `gung-ho`, `ghcollab`, `gungho`, `gunghocollab`, `gh`                                           |
-| Fruit Dragon                      | `fruitdragon`, `fruitdra`, `fruit`                                                              |
-| PAD Cross Collab                  | `padcrosscollab`                                                                                |
-| Pirates                           | `pirates`                                                                                       |
-| Batman Collab                     | `batmancollab`                                                                                  |
-| Three Kindoms Tenka Trigger       | `threekindomstenkatrigger`                                                                      |
-| ECO Collab                        | `eco`, `ecocollab`                                                                              |
-| Carbuncle                         | `carbuncle`                                                                                     |
-| Halloween                         | `hw`, `halloween`, `h`                                                                          |
-| Goblin                            | `goblin`                                                                                        |
-| Japanese Genesis God              | `japanesegenesisgod`, `gfe`, `festexclusive`                                                    |
-| Magazine All Stars Collab         | `allstar`, `magazineallstarscollab`, `allstars`, `magazine`                                     |
-| Healer Girl                       | `healergirl`                                                                                    |
-| Angry Birds Collab                | `ab`, `angrybirdscollab`, `angrybirds`                                                          |
-| McDonalds Collab                  | `mcdonalds`, `mcd`, `mcdonaldscollab`                                                           |
-| Fairy Tale                        | `fairytale`                                                                                     |
-| Japanese God                      | `japanese1`, `japan1`, `japani`, `japanesei`, `jp1`, `japanesegod`                              |
-| Number Dragons                    | `numberdragons`                                                                                 |
-| Evangelion Collab                 | `evangelioncollab`, `eva`, `evangelion`                                                         |
-| Monster Point                     | `mp`, `monsterpoint`, `mpdra`                                                                   |
-| Ninja Mob                         | `threekingdom`, `3k`, `ninjamob`                                                                |
-| Fes Heroine                       | `heroine`, `fesheroine`                                                                         |
-| GodFest Exclusive                 | `godfestexclusive`, `gfe`, `festexclusive`                                                      |
-| Constellation God                 | `constellation1`, `constellationgod`, `mech1`, `stargod1`, `cons1`, `constellation`             |
-| Greco-Roman God II                | `greco2`, `grecoii`, `greek2`, `grecoroman2`, `greco-romangodii`, `gr2`, `grecoromanii`         |
-| Shonen Champion                   | `shonenchampion`, `shonen`                                                                      |
-| Slime                             | `slime`                                                                                         |
-| Christmas                         | `christmas`, `xmas`, `xm`                                                                       |
-| Star Weaving Faeries              | `starweavingfaeries`                                                                            |
-| Unsorted                          | `unsorted`                                                                                      |
-| Crows x Worst Collab              | `crowsxworstcollab`, `worst`, `crows`                                                           |
-| Irish Morrigan                    | `gfe`, `irishmorrigan`, `festexclusive`                                                         |
-| Ogre                              | `ogre`                                                                                          |
-| Capybara-san Collab               | `capybara`, `capybara-sancollab`                                                                |
-| Pengdra                           | `pengdra`                                                                                       |
-| Steel Star God                    | `steelstargod`, `gfe`, `festexclusive`                                                          |
-| Taiko no Tatsujin Collab          | `taiko`, `taikonotatsujincollab`                                                                |
-| Takaoka City Collab               | `takaoka`, `takaokacitycollab`                                                                  |
-| Archangel                         | `archangel`, `aa1`, `angel1`, `archangel1`                                                      |
-| Dragonbound & Dragoncaller        | `dragonbound&dragoncaller`, `dbdc`                                                              |
-| Special Descended                 | `specialdescended`                                                                              |
-| Archdemon                         | `archdemon`, `demons`, `demon`, `ad`                                                            |
-| Mystic Dragon                     | `mysticdragon`                                                                                  |
-| Greco-Roman God III               | `grecoroman3`, `grecoromaniii`, `grecoiii`, `greco3`, `gr3`, `greek3`, `greco-romangodiii`      |
-| Sky Dragon                        | `skydragon`, `skydra`                                                                           |
-| Norn                              | `gfe`, `norn`, `festexclusive`                                                                  |
-| Monster Hunter Collab             | `mh`, `monsterhunter`, `monsterhuntercollab`, `monhun`                                          |
-| Wisdom Kings                      | `wisegod`, `wisdom`, `wisdomkings`, `wisdomgod`                                                 |
-| Guardian Dragon                   | `guardiandragon`                                                                                |
-| Story Mode                        | `story`, `storymode`                                                                            |
-| Ripper Dragon                     | `ripperdra`, `ripper`, `ripperdragon`                                                           |
-| Mystics & Spectres                | `spectres`, `mystic`, `mystics`, `shikigami`, `mystics&spectres`, `spectre`                     |
-| Fest Three Kingdoms               | `festthreekingdoms`, `gfe`, `festexclusive`                                                     |
-| Legendary Dragon                  | `legendarydragon`                                                                               |
-| Demon Lord                        | `demonlord`, `gfe`, `festexclusive`                                                             |
-| Three Kingdoms II                 | `3kingdom2`, `3k2`, `threekingdomsii`, `threekingdom2`                                          |
-| Japanese Myth                     | `japanesemyth`                                                                                  |
-| Sengoku Ninja                     | `ninja`, `sengokuninja`                                                                         |
-| Cat Dragon                        | `catdragon`                                                                                     |
-| Utility Latent Tamadra            | `latent`, `utilitylatenttamadra`                                                                |
-| Radar 5                           | `radar5`                                                                                        |
-| Ragnarok Online Collab            | `ragnarokonlinecollab`                                                                          |
-| Yu Yu Hakusho Collab              | `yuyuhakusho`, `yyh`, `yuyuhakushocollab`                                                       |
-| Sacred Relic Dragon Saga          | `tales`, `sacredrelicdragonsaga`, `relic`, `artifact`, `sacredrelic`                            |
-| Street Fighter V: Arcade Edition  | `sf`, `streetfighter`, `streetfighterv:arcadeedition`, `sfv`                                    |
-| Weapons/Braves                    | `weapon`, `weapons/braves`                                                                      |
-| Bowl Dragon                       | `bowldragon`                                                                                    |
-| Valentine's Day                   | `valentines`, `valentine'sday`, `v`, `valentine`, `vday`                                        |
-| Justice League                    | `justiceleague`, `dc`, `dcuniverse`, `jl`                                                       |
-| Dracoblades                       | `gfe`, `dracoblades`, `festexclusive`                                                           |
-| Gunma Collab                      | `gunmacollab`, `gunma`                                                                          |
-| Spring Fest Exchange              | `festexclusive`, `gfe`, `springfestexchange`, `sgfe`                                            |
-| Rider                             | `rider`                                                                                         |
-| Ancient Dragon                    | `ancientdragon`                                                                                 |
-| Attack on Titan                   | `attackontitan`, `aot`                                                                          |
-| Samurai Shodown                   | `samuraishodown`, `samsho`                                                                      |
-| Lovecraft                         | `lovecraft`, `greatoldone`, `lovecraftian`, `cthulhumythos`                                     |
-| Mechdragon God                    | `mechdragongod`, `gfe`, `festexclusive`                                                         |
-| Spring Forward Exchange           | `springforwardexchange`, `gfe`, `festexclusive`, `sgfe`                                         |
-| Ace Attorney 6 Collab             | `aceattorney6collab`, `aceattorney`                                                             |
-| Legendary Hero                    | `hero`, `legendaryhero`                                                                         |
-| Special PEM                       | `specialpem`, `pem`                                                                             |
-| Fujimi Fantasia Collab            | `fujimifantasiacollab`, `slayers`, `fujimi`                                                     |
-| Awoken Material                   | `awokenmaterial`                                                                                |
-| Descended Loot                    | `descendedloot`                                                                                 |
-| Miscellaneous                     | `miscellaneous`                                                                                 |
-| Insect Dragon                     | `insectdragon`                                                                                  |
-| Power Rangers                     | `pr`, `ranger`, `powerrangers`                                                                  |
-| Skill Level Up                    | `skilllevelup`                                                                                  |
-| Japanese Storm God                | `japanesestormgod`, `gfe`, `festexclusive`                                                      |
-| Princess Punt Collab              | `pp`, `princesspunt`, `princesspuntcollab`                                                      |
-| Stat Enhance Latent Tamadra       | `statenhancelatenttamadra`                                                                      |
-| Killer Latent Tamadra             | `killerlatenttamadra`                                                                           |
-| Elemental                         | `elemental`                                                                                     |
-| New Years                         | `ny`, `newyears`                                                                                |
-| Mech Dragon                       | `mechdra`, `mechdragon`                                                                         |
-| Fate/stay night Heaven's Feel     | `fate/staynightheaven'sfeel`, `fsn`, `fate`                                                     |
-| Marionette                        | `marionette`, `puppet`                                                                          |
-| Egyptian God II                   | `e2`, `egyptian2`, `egypt2`, `egyptiangodii`                                                    |
-| Greco-Roman Myth                  | `greco-romanmyth`                                                                               |
-| Radar 3                           | `radar3`                                                                                        |
-| Sunday All Stars Collab           | `allstar`, `allstars`, `sundayallstarscollab`                                                   |
-| Gintama                           | `gintama`                                                                                       |
-| Radar 2                           | `radar2`                                                                                        |
-| Voltron Collab                    | `voltron`, `voltroncollab`                                                                      |
-| BEAMS Collab                      | `beamscollab`                                                                                   |
-| Armor Dragon                      | `armordragon`                                                                                   |
-| PAD Appreciation Exchange         | `gfe`, `padappreciationexchange`, `festexclusive`, `sgfe`                                       |
-| Samurai God II                    | `samurai2`, `sengoku2`, `samuraigodii`, `sam2`, `samuraigodsii`, `samuraigods2`                 |
-| Knight                            | `knight`                                                                                        |
-| Gemstone Princess                 | `gemstoneprincess`, `gemstone`                                                                  |
-| Wisedragon                        | `wisedra`, `wisedragon`                                                                         |
-| Technical Machine Boss            | `technicalmachineboss`                                                                          |
-| PAD Appreciation 2019 Exchange    | `gfe`, `sgfe`, `festexclusive`, `padappreciation2019exchange`                                   |
-| Devil Mob                         | `devilmob`                                                                                      |
-| Weapons/Braves II                 | `weapon`, `weapons/bravesii`                                                                    |
-| Great Witch I                     | `greatwitchi`, `gfe`, `festexclusive`                                                           |
-| Radar 1                           | `radar1`                                                                                        |
-| Warchief Dragon                   | `warchiefdragon`                                                                                |
-| Dragon Rider Girl                 | `dragonridergirl`                                                                               |
-| Dimension Dragon                  | `dimensiondragon`                                                                               |
-| Orb Dragon                        | `orbdragon`                                                                                     |
-| Armor Knight                      | `armorknight`                                                                                   |
-| Celtic God                        | `celticgod`, `celtic`                                                                           |
-| Deadly Sin Dragons & Key Heroes   | `sins`, `sindra`, `deadlysindragons&keyheroes`, `keys`, `sdkh`                                  |
-| Ninja Hattori Collab              | `ninjahattoricollab`, `ninja-hattori`                                                           |
-| Great Witch II                    | `gfe`, `greatwitchii`, `festexclusive`                                                          |
-| Shinkalion                        | `train`, `shinka`, `shinkalion`                                                                 |
-| Radar 4                           | `radar4`                                                                                        |
-| Mesopotamian Gods                 | `meso`, `mesopotamiangods`, `mesogods`, `mesopotamia`, `mesopotamian`                           |
-| Prehistoric Dragon                | `prehistoricdragon`                                                                             |
-| Ghost in the Shell Collab         | `ghostintheshellcollab`                                                                         |
-| Samurai Dragon                    | `samuraidragon`                                                                                 |
-| Persona Collab                    | `personacollab`, `persona`                                                                      |
-| Magic: The Gathering Collab       | `mtg`, `magic`, `magicthegathering`, `magic:thegatheringcollab`                                 |
-| Companion Dragon                  | `companiondragon`                                                                               |
-| Devil May Cry                     | `devilmaycry`, `dmc`                                                                            |
-| Dog Dragon                        | `dogdragon`                                                                                     |
-| Pirate Dragon                     | `piratedragon`                                                                                  |
-| Marvel Collab                     | `marvelcollab`                                                                                  |
-| My Hero Academia                  | `mha`, `myheroacademia`                                                                         |
-| Yu-Gi-Oh! Duel Monsters Collab    | `yu-gi-oh!duelmonsterscollab`, `yugioh`, `ygo`                                                  |
-| Monogatari                        | `monogatari`                                                                                    |
-| Contract Dragon                   | `contractdragon`                                                                                |
-| Iron Star Dragon                  | `ironstardragon`                                                                                |
-| Cyber Beast                       | `cyber`, `cyberbeast`                                                                           |
-| Coloring Book                     | `coloringbook`, `contest`, `coloring`                                                           |
-| Ninjala                           | `ninjala`, `gh`                                                                                 |
-| Picture Book Exclusive            | `picturebookexclusive`, `gfe`, `festexclusive`                                                  |
-| Fey                               | `fey`                                                                                           |
-| Submarine                         | `submarine`                                                                                     |
-| Moltdra                           | `moltdra`                                                                                       |
-| Design Contest Monsters           | `designcontestmonsters`                                                                         |
-| PAD W                             | `padw`                                                                                          |
-| 9th Anniversary Memorial Exchange | `9thanniversarymemorialexchange`                                                                |
-| Christmas REM (2014)              | `xmas`                                                                                          |
-| Ex GodFest                        | `exgfe`                                                                                         |
-| Nightmare Street                  | `heroine`                                                                                       |
-| Super GodFest Exclusive           | `gfe`                                                                                           |
-| Odin                              | `gfe`, `festexclusive`, `odingfe`                                                               |
-| Sonia                             | `soniagfe`, `gfe`, `festexclusive`                                                              |
-| Metatron                          | `gfe`, `metatrongfe`, `festexclusive`                                                           |
-| Kali                              | `kaligfe`, `gfe`, `festexclusive`                                                               |
-| Fenrir                            | `fenrirgfe`, `gfe`, `festexclusive`                                                             |
-| Sherias                           | `sheriasgfe`, `gfe`, `festexclusive`                                                            |### Attributes
+| Meaning                               | Tokens                             |
+|---------------------------------------|------------------------------------|
+| Gungho Collab 2                       | `gunghocollab2`                    |
+| Yu Yu Hakusho Collab                  | `yuyuhakushocollab`                |
+| Monster Exchange                      | `monsterexchange`                  |
+| Descended                             | `descended`                        |
+| Egyptian God                          | `egyptiangod`                      |
+| Skill Level Up                        | `skilllevelup`                     |
+| PAD Radar                             | `padradar`                         |
+| Stat Enhance Latent Tamadra           | `statenhancelatenttamadra`         |
+| Pepper Collab                         | `peppercollab`                     |
+| PAD Academy                           | `padacademy`                       |
+| Killer Latent Tamadra                 | `killerlatenttamadra`              |
+| Duel Masters                          | `duelmasters`                      |
+| Arena Invade Equip Material           | `arenainvadeequipmaterial`         |
+| Wisdom Kings                          | `wisdomkings`                      |
+| Evolve Gem                            | `evolvegem`                        |
+| Chinese God                           | `chinesegod`                       |
+| Chibi Collection                      | `chibicollection`                  |
+| Shaman King Collab                    | `shamankingcollab`                 |
+| Shonen Champion                       | `shonenchampion`                   |
+| Story Mode                            | `storymode`                        |
+| Special Descended                     | `specialdescended`                 |
+| Toy Dragon                            | `toydragon`                        |
+| Monster Hunter Collab                 | `monsterhuntercollab`              |
+| Sengoku Ninja                         | `sengokuninja`                     |
+| Greco-Roman God II                    | `greco-romangodii`                 |
+| Angel II                              | `angelii`                          |
+| Samurai God                           | `samuraigod`                       |
+| Misc. GodFest Exclusive               | `misc.godfestexclusive`            |
+| Pengdra                               | `pengdra`                          |
+| Submarine                             | `submarine`                        |
+| Metal Dragon                          | `metaldragon`                      |
+| Ogre                                  | `ogre`                             |
+| Halloween                             | `halloween`                        |
+| Hello Kitty Collab                    | `hellokittycollab`                 |
+| Moltdra                               | `moltdra`                          |
+| Contract Dragonbound                  | `contractdragonbound`              |
+| Redeemable                            | `redeemable`                       |
+| Jujutsu Kaisen                        | `jujutsukaisen`                    |
+| Great Witch II                        | `greatwitchii`                     |
+| Evo Material                          | `evomaterial`                      |
+| Gunma Collab                          | `gunmacollab`                      |
+| Dragon Quest: Adventure of Dai Collab | `dragonquest:adventureofdaicollab` |
+| PAD Island                            | `padisland`                        |
+| Sunday All Stars Collab               | `sundayallstarscollab`             |
+| Ragnarok Odyssey Ace Collab           | `ragnarokodysseyacecollab`         |
+| Illusory Artists                      | `illusoryartists`                  |
+| Ancient Dragon                        | `ancientdragon`                    |
+| Princess Punt Collab                  | `princesspuntcollab`               |
+| Mystic Knight                         | `mysticknight`                     |
+| Royals                                | `royals`                           |
+| CD Collab                             | `cdcollab`                         |
+| Poring                                | `poring`                           |
+| Weapons/Braves II                     | `weapons/bravesii`                 |
+| Descended Loot                        | `descendedloot`                    |
+| Power Pros Collab                     | `powerproscollab`                  |
+| Persona Collab                        | `personacollab`                    |
+| Ghost in the Shell Collab             | `ghostintheshellcollab`            |
+| Batman Collab                         | `batmancollab`                     |
+| Rurouni Kenshin Collab                | `rurounikenshincollab`             |
+| Heroine                               | `heroine`                          |
+| Shinra Bansho Collab                  | `shinrabanshocollab`               |
+| New Years                             | `newyears`                         |
+| Misc Skill Up Monsters                | `miscskillupmonsters`              |
+| Dimension Dragon Caller               | `dimensiondragoncaller`            |
+| Fate/stay night Heaven's Feel         | `fate/staynightheaven'sfeel`       |
+| Heroic God                            | `heroicgod`                        |
+| Armor Knight                          | `armorknight`                      |
+| Gintama                               | `gintama`                          |
+| Monster Point                         | `monsterpoint`                     |
+| Japanese Storm God                    | `japanesestormgod`                 |
+| Unsorted                              | `unsorted`                         |
+| Demon Slayer                          | `demonslayer`                      |
+| Egyptian God II                       | `egyptiangodii`                    |
+| Norn                                  | `norn`                             |
+| Street Fighter V: Arcade Edition      | `streetfighterv:arcadeedition`     |
+| Fairy Tale                            | `fairytale`                        |
+| Attack Stance                         | `attackstance`                     |
+| Greco-Roman God                       | `greco-romangod`                   |
+| Valentine's Day                       | `valentine'sday`                   |
+| Evangelion Collab                     | `evangelioncollab`                 |
+| Justice League                        | `justiceleague`                    |
+| Dracoblades                           | `dracoblades`                      |
+| Saint Seiya Collab                    | `saintseiyacollab`                 |
+| Deadly Sin Dragons & Key Heroes       | `deadlysindragons&keyheroes`       |
+| Fullmetal Alchemist Collab            | `fullmetalalchemistcollab`         |
+| Draconic Orchestra                    | `draconicorchestra`                |
+| Ultraman                              | `ultraman`                         |
+| Bowl Dragon                           | `bowldragon`                       |
+| Attack on Titan                       | `attackontitan`                    |
+| Fujimi Fantasia Collab                | `fujimifantasiacollab`             |
+| One Punch Man                         | `onepunchman`                      |
+| Christmas                             | `christmas`                        |
+| Yokai Watch                           | `yokaiwatch`                       |
+| Norse God                             | `norsegod`                         |
+| Crows x Worst Collab                  | `crowsxworstcollab`                |
+| Japanese God II                       | `japanesegodii`                    |
+| Shinkalion                            | `shinkalion`                       |
+| June Bride                            | `junebride`                        |
+| Rider                                 | `rider`                            |
+| Irish Morrigan                        | `irishmorrigan`                    |
+| Ace Attorney 6 Collab                 | `aceattorney6collab`               |
+| Awoken Material                       | `awokenmaterial`                   |
+| Utility Latent Tamadra                | `utilitylatenttamadra`             |
+| Special Gift                          | `specialgift`                      |
+| Ragnarok Online Collab                | `ragnarokonlinecollab`             |
+| PAD Cross Collab                      | `padcrosscollab`                   |
+| Indian God                            | `indiangod`                        |
+| Steel Star God                        | `steelstargod`                     |
+| Voltron Collab                        | `voltroncollab`                    |
+| Archangel                             | `archangel`                        |
+| Archdemon                             | `archdemon`                        |
+| Three Kingdoms                        | `threekingdoms`                    |
+| My Hero Academia                      | `myheroacademia`                   |
+| Indian God II                         | `indiangodii`                      |
+| Dragon Swordman                       | `dragonswordman`                   |
+| Bikkuriman Collab                     | `bikkurimancollab`                 |
+| Final Fantasy Collab                  | `finalfantasycollab`               |
+| Samurai Shodown                       | `samuraishodown`                   |
+| Companion Dragon                      | `companiondragon`                  |
+| Spring Forward Exchange               | `springforwardexchange`            |
+| Great Witch I                         | `greatwitchi`                      |
+| Monogatari                            | `monogatari`                       |
+| Sword Art Online                      | `swordartonline`                   |
+| Phantom Demon                         | `phantomdemon`                     |
+| Golem                                 | `golem`                            |
+| Mechdragon God                        | `mechdragongod`                    |
+| Demon Lord                            | `demonlord`                        |
+| Lovecraft                             | `lovecraft`                        |
+| Japanese Genesis God                  | `japanesegenesisgod`               |
+| Late Bloomer Dragon                   | `latebloomerdragon`                |
+| Fest Three Kingdoms                   | `festthreekingdoms`                |
+| Star-Twined Fairies                   | `star-twinedfairies`               |
+| Slime                                 | `slime`                            |
+| Baskin-Robbins Collab                 | `baskin-robbinscollab`             |
+| Carbuncle                             | `carbuncle`                        |
+| Angry Birds Collab                    | `angrybirdscollab`                 |
+| Guardian Dragon                       | `guardiandragon`                   |
+| Goblin                                | `goblin`                           |
+| Fey                                   | `fey`                              |
+| Mystics & Spectres                    | `mystics&spectres`                 |
+| Number Dragons                        | `numberdragons`                    |
+| Devil May Cry                         | `devilmaycry`                      |
+| Flower Dragon                         | `flowerdragon`                     |
+| Dragonbound & Dragoncaller            | `dragonbound&dragoncaller`         |
+| Japanese Myth                         | `japanesemyth`                     |
+| Fruit Dragon                          | `fruitdragon`                      |
+| Takaoka City Collab                   | `takaokacitycollab`                |
+| DDQ Collab                            | `ddqcollab`                        |
+| Devil Mob                             | `devilmob`                         |
+| Radar 3                               | `radar3`                           |
+| Healer Girl                           | `healergirl`                       |
+| Constellation God II                  | `constellationgodii`               |
+| Sky Dragon                            | `skydragon`                        |
+| PAD Appreciation 2019 Exchange        | `padappreciation2019exchange`      |
+| Japanese God                          | `japanesegod`                      |
+| Taiko no Tatsujin Collab              | `taikonotatsujincollab`            |
+| Dragon Ball Collab                    | `dragonballcollab`                 |
+| Contract Dragon                       | `contractdragon`                   |
+| Spring Fest Exchange                  | `springfestexchange`               |
+| 9th Anniversary Memorial Exchange     | `9thanniversarymemorialexchange`   |
+| Mesopotamian Gods                     | `mesopotamiangods`                 |
+| Technical Machine Boss                | `technicalmachineboss`             |
+| Gemstone Princess                     | `gemstoneprincess`                 |
+| Samurai God II                        | `samuraigodii`                     |
+| ECO Collab                            | `ecocollab`                        |
+| PAD Appreciation Exchange             | `padappreciationexchange`          |
+| BEAMS Collab                          | `beamscollab`                      |
+| Special PEM                           | `specialpem`                       |
+| Iron Star Dragon                      | `ironstardragon`                   |
+| GROOVE COASTER Collab                 | `groovecoastercollab`              |
+| Miscellaneous                         | `miscellaneous`                    |
+| Magazine All Stars Collab             | `magazineallstarscollab`           |
+| BLEACH Collab                         | `bleachcollab`                     |
+| Marvel Collab                         | `marvelcollab`                     |
+| Monster Hunter 4G Collab              | `monsterhunter4gcollab`            |
+| Power Rangers                         | `powerrangers`                     |
+| Mech Dragon                           | `mechdragon`                       |
+| Starter Dragon                        | `starterdragon`                    |
+| Kamen Rider                           | `kamenrider`                       |
+| Tales of Artifact Dragons             | `talesofartifactdragons`           |
+| Puzzle & Dragons Z Collab             | `puzzle&dragonszcollab`            |
+| Three Kingdoms II                     | `threekingdomsii`                  |
+| Constellation God                     | `constellationgod`                 |
+| Pirate Dragon                         | `piratedragon`                     |
+| Prince of Tennis                      | `princeoftennis`                   |
+| Clash of Clans Dungeon                | `clashofclansdungeon`              |
+| Celtic God                            | `celticgod`                        |
+| Knight                                | `knight`                           |
+| Greco-Roman God III                   | `greco-romangodiii`                |
+| Capybara-san Collab                   | `capybara-sancollab`               |
+| Ripper Dragon                         | `ripperdragon`                     |
+| Marionette                            | `marionette`                       |
+| Three Kindoms Tenka Trigger           | `threekindomstenkatrigger`         |
+| Ninja Hattori Collab                  | `ninjahattoricollab`               |
+| Mystic Dragon                         | `mysticdragon`                     |
+| Dimension Dragon                      | `dimensiondragon`                  |
+| HUNTER×HUNTER Collab                  | `hunter×huntercollab`              |
+| Coloring Book                         | `coloringbook`                     |
+| Elemental                             | `elemental`                        |
+| Armor Dragon                          | `armordragon`                      |
+| Mythical Beast                        | `mythicalbeast`                    |
+| Kinnikuman Collab                     | `kinnikumancollab`                 |
+| Warchief Dragon                       | `warchiefdragon`                   |
+| Dragon Rider Girl                     | `dragonridergirl`                  |
+| GungHo Collab Pal Egg                 | `gunghocollabpalegg`               |
+| Pirates                               | `pirates`                          |
+| Magician                              | `magician`                         |
+| PAD Battle Tournament Collab          | `padbattletournamentcollab`        |
+| Picture Book Exclusive                | `picturebookexclusive`             |
+| Stone Dragon                          | `stonedragon`                      |
+| Cyber Dragon                          | `cyberdragon`                      |
+| Cyber Beast                           | `cyberbeast`                       |
+| Dog Dragon                            | `dogdragon`                        |
+| Fist of the North Star                | `fistofthenorthstar`               |
+| Insect Dragon                         | `insectdragon`                     |
+| Design Contest Monsters               | `designcontestmonsters`            |
+| Radar 5                               | `radar5`                           |
+| KOF Collab                            | `kofcollab`                        |
+| Orb Dragon                            | `orbdragon`                        |
+| Cat Dragon                            | `catdragon`                        |
+| Snow Globe Dragon                     | `snowglobedragon`                  |
+| Mickey Mouse & Friends                | `mickeymouse&friends`              |
+| Samurai God III                       | `samuraigodiii`                    |
+| Star Wars                             | `starwars`                         |
+| Legendary Hero                        | `legendaryhero`                    |
+| Yu-Gi-Oh! Duel Monsters Collab        | `yu-gi-oh!duelmonsterscollab`      |
+| PAD W                                 | `padw`                             |
+| Chaser                                | `chaser`                           |
+| Chimera                               | `chimera`                          |
+| Ninjala                               | `ninjala`                          |
+| Resist Latent Tamadra                 | `resistlatenttamadra`              |
+| Magic: The Gathering Collab           | `magic:thegatheringcollab`         |
+| Prehistoric Dragon                    | `prehistoricdragon`                |
+| Weapons/Braves                        | `weapons/braves`                   |
+| Radar 4                               | `radar4`                           |
+| Greco-Roman Myth                      | `greco-romanmyth`                  |
+| Samurai Dragon                        | `samuraidragon`                    |
+| Legendary Dragon                      | `legendarydragon`                  |
+| Gungho Collab                         | `gunghocollab`                     |
+| Pink REM                              | `pinkrem`                          |
+| Grimoire                              | `grimoire`                         |
+| Radar 2                               | `radar2`                           |
+| Radar 1                               | `radar1`                           |
+| Ninja Mob                             | `ninjamob`                         |
+| Wisedragon                            | `wisedragon`                       |
+| 10th Anniversary Memorial Exchange    | `10thanniversarymemorialexchange`  |
+| McDonalds Collab                      | `mcdonaldscollab`                  |### Attributes
 
 | Meaning     | Tokens                                                                                                                                                              |
 |-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
