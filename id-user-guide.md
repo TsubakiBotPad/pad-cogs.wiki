@@ -73,19 +73,6 @@ Jump to:
 
 
 
-Jump to:
-
-* [Types](#types)
-* [Evolutions](#evolutions)
-* [Misc](#misc)
-* [Awakenings](#awakenings)
-* [Series](#series)
-* [Attributes](#attributes)
-
-
-
-
-
 ### Evolutions
 
 | Meaning            | Tokens                                                   |
