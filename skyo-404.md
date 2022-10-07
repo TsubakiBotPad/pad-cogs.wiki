@@ -1,1 +1,1 @@
-Uh oh! We couldn't resolve this dungeon id. Please report the dungeon id you were trying to reach to us using the `^feedback` command or in the Tsubaki discord server (https://discord.gg/QCRxNtC)!
+Uh oh! We couldn't resolve this dungeon id. Please report the dungeon id you were trying to reach along with what dungeon you expected to get to us using the `^feedback` command or in the Tsubaki discord server (https://discord.gg/QCRxNtC)!
