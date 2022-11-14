@@ -1,5 +1,3 @@
-This guide is about `^id3`!!
-
 Jump to...
 * [Example queries](#example-queries)
 * [Parts of a query](#parts-of-a-query)
